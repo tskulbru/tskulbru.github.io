@@ -11,18 +11,18 @@ const siteURL = 'https://tskulbru.dev';
 const portfolioItems = [
 	{ name: 'follow.fast', type: 'WebApplication', description: 'Social media posts made from your real app screens. AI drafts slideshows from your screenshots and push notifications every day, then publishes them to TikTok, Instagram, Facebook, Threads and Bluesky. In private beta.', category: 'BusinessApplication', os: 'Web', url: 'https://follow.fast' },
 	{ name: 'Puddlekin', type: 'MobileApplication', description: 'Shared baby tracker for feeds, sleep and diapers. Log in a few taps, then invite a partner, grandparent or nanny so everyone sees the same day. Records care, never prescribes it.', category: 'HealthApplication', os: 'iOS', url: 'https://puddlekin.app', installUrl: 'https://apps.apple.com/us/app/puddlekin-baby-tracker/id6818778934', price: '0' },
-	{ name: 'Gutrude', type: 'MobileApplication', description: 'Poop tracker and trigger food log. Blame a food in one tap and Gutrude, your cranky gut in a cardigan, keeps score on your hunches. Logs stay on the phone; a record to bring to your doctor or dietitian.', category: 'HealthApplication', os: 'iOS', url: 'https://gutrude.com', installUrl: 'https://apps.apple.com/us/app/gutrude-poop-tracker-ibs/id6818510934', price: '0' },
+	{ name: 'Gutrude', type: 'MobileApplication', description: 'Poop tracker and trigger food log. Blame a food in one tap and Gutrude, your cranky gut in a cardigan, keeps score on your hunches. Logs stay on the phone; a record to bring to your doctor or dietitian.', category: 'HealthApplication', os: ['iOS', 'Android'], url: 'https://gutrude.com', installUrl: 'https://apps.apple.com/us/app/gutrude-poop-tracker-ibs/id6818510934', price: '0' },
 	{ name: 'Smia', type: 'WebApplication', description: 'Private Git hosting and CI for European companies. A dedicated Forgejo instance per company on European providers, encrypted at rest, with CI jobs running in isolated Firecracker microVMs. In the making, invite-only.', category: 'DeveloperApplication', os: 'Web', url: 'https://smia.dev' },
 	{ name: 'PadelIQ', type: 'MobileApplication', description: 'AI match analysis for padel players. Film one rally through the court glass and get a positioning heatmap and three concrete fixes — all computer vision runs on-device, video never leaves the iPhone.', category: 'SportsApplication', os: 'iOS', url: 'https://apps.apple.com/us/app/padeliq-ai-match-analysis/id6796823937', price: '0' },
 	{ name: 'Plask', type: 'WebApplication', description: 'A private P&L for makers who run more than one product. Revenue from Stripe, RevenueCat and the app stores next to GA4 traffic, minus ad spend and fixed costs, with up to three weekly Focus cards on the products that need you.', category: 'BusinessApplication', os: 'Web', url: 'https://plask.dev' },
 	{ name: 'APIDrift', type: 'WebApplication', description: 'API breaking change alerts and migration guides. Monitors 25+ APIs daily, uses AI to classify changes by severity, and generates step-by-step migration guides.', category: 'DeveloperApplication', os: 'Web', url: 'https://apidrift.dev' },
-	{ name: 'Linetris', type: 'MobileApplication', description: 'Daily block puzzle game. Place pieces to clear lines and chain combos in a new puzzle every day.', category: 'GameApplication', os: 'iOS', url: 'https://apps.apple.com/us/app/linetris-daily-block-puzzle/id6759858457', price: '0' },
-	{ name: 'Neimr', type: 'MobileApplication', description: 'Baby name matcher for couples. Both parents swipe through names on their own phones, and Neimr shows the names you both like.', category: 'LifestyleApplication', os: 'iOS', url: 'https://apps.apple.com/us/app/neimr-baby-name-matcher/id6758278121', price: '0' },
-	{ name: 'BibleWise', type: 'MobileApplication', description: 'Bible quiz game. Test your Biblical knowledge through trivia quizzes with multiple game modes and levels.', category: 'GameApplication', os: 'iOS', url: 'https://apps.apple.com/us/app/biblewise-bible-quiz-game/id6758916009', price: '0' },
+	{ name: 'Linetris', type: 'MobileApplication', description: 'Daily block puzzle game. Place pieces to clear lines and chain combos in a new puzzle every day.', category: 'GameApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/linetris-daily-block-puzzle/id6759858457', price: '0' },
+	{ name: 'Neimr', type: 'MobileApplication', description: 'Baby name matcher for couples. Both parents swipe through names on their own phones, and Neimr shows the names you both like.', category: 'LifestyleApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/neimr-baby-name-matcher/id6758278121', price: '0' },
+	{ name: 'BibleWise', type: 'MobileApplication', description: 'Bible quiz game. Test your Biblical knowledge through trivia quizzes with multiple game modes and levels.', category: 'GameApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/biblewise-bible-quiz-game/id6758916009', price: '0' },
 	{ name: 'Mockingjay', type: 'MobileApplication', description: 'Secure bodycam app. Records video with real-time AES-256-GCM encryption and encrypted cloud backup, so recordings survive even if the phone is taken.', category: 'MultimediaApplication', os: 'iOS', url: 'https://apps.apple.com/us/app/mockingjay-secure-bodycam/id6758616261', price: '0' },
-	{ name: 'GraceLock', type: 'MobileApplication', description: 'Pray before you scroll. Locks distracting apps until you have taken a moment to pray, using Apple Screen Time.', category: 'LifestyleApplication', os: 'iOS', url: 'https://apps.apple.com/us/app/gracelock-pray-screen-time/id6758113098', price: '0' },
-	{ name: 'MyVisualRoutine', type: 'MobileApplication', description: 'Visual schedules and choice boards for autistic and ADHD children. Helps kids follow daily routines with picture-based steps.', category: 'HealthApplication', os: 'iOS', url: 'https://myvisualroutine.com', installUrl: 'https://apps.apple.com/us/app/myvisualroutine-autism-adhd/id6757563805', price: '0' },
-	{ name: 'BuzzBlast', type: 'MobileApplication', description: 'Turn your iPhone into a quiz game buzzer for group trivia nights.', category: 'EntertainmentApplication', os: 'iOS', url: 'https://apps.apple.com/us/app/buzzblast-quiz-buzzer-app/id6757406066', price: '0' },
+	{ name: 'GraceLock', type: 'MobileApplication', description: 'Pray before you scroll. Locks distracting apps until you have taken a moment to pray, using Screen Time on iPhone and native app blocking on Android.', category: 'LifestyleApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/gracelock-pray-screen-time/id6758113098', price: '0' },
+	{ name: 'MyVisualRoutine', type: 'MobileApplication', description: 'Visual schedules and choice boards for autistic and ADHD children. Helps kids follow daily routines with picture-based steps.', category: 'HealthApplication', os: ['iOS', 'Android'], url: 'https://myvisualroutine.com', installUrl: 'https://apps.apple.com/us/app/myvisualroutine-autism-adhd/id6757563805', price: '0' },
+	{ name: 'BuzzBlast', type: 'MobileApplication', description: 'Turn your phone into a quiz game buzzer for group trivia nights.', category: 'EntertainmentApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/buzzblast-quiz-buzzer-app/id6757406066', price: '0' },
 	{ name: 'Stao', type: 'SoftwareApplication', description: 'Standing desk reminder. Uses the 20-8-2 pattern to remind you to alternate between sitting, standing and moving.', category: 'HealthApplication', os: ['iOS', 'macOS', 'Android', 'Windows', 'Linux'], url: 'https://www.stao.app/', installUrl: 'https://apps.apple.com/us/app/stao-standing-desk-reminder/id6756825085', price: '2.99' },
 	{ name: 'Kvile', type: 'SoftwareApplication', description: 'Lightweight desktop HTTP client built around plain-text .http files. Offline-first, no account, open source. Built with Tauri and Rust.', category: 'DeveloperApplication', os: ['macOS', 'Windows', 'Linux'], url: 'https://kvile.app/', sameAs: 'https://github.com/tskulbru/kvile', price: '0' },
 ];
@@ -371,8 +371,8 @@ const portfolioSchema = {
 				<p>
 					Gutrude Plus also watches the foods you never blamed and shows a pattern only when your logs
 					line up, with the real numbers. It's a tracker, not a doctor: no diagnosis, no advice, just a
-					clean record to take to your doctor or dietitian. Everything is stored on the iPhone with
-					SwiftData. No account, no camera, no ads, and no health data leaves the device.
+					clean record to take to your doctor or dietitian. Everything is stored on the phone.
+					No account, no camera, no ads, and no health data leaves the device.
 				</p>
 			</div>
 
@@ -381,6 +381,8 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Built with</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">SwiftUI</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Kotlin</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Jetpack Compose</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Swift 6</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">SwiftData</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">WidgetKit</span>
@@ -395,6 +397,7 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Platforms</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">Android</span>
 				</div>
 			</div>
 
@@ -410,6 +413,17 @@ const portfolioSchema = {
 						<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
 					</svg>
 					App Store
+				</a>
+				<a
+					href="https://play.google.com/store/apps/details?id=dev.tskulbru.gutrude"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-gray-300 dark:border-gray-600 hover:border-green-600 hover:text-green-600 transition-colors"
+				>
+					<svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+						<path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/>
+					</svg>
+					Google Play
 				</a>
 				<a
 					href="https://gutrude.com"
@@ -974,6 +988,8 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Built with</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">SwiftUI</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Kotlin</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Jetpack Compose</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Firebase</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Cloud Firestore</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">RevenueCat</span>
@@ -985,6 +1001,7 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Platforms</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">Android</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iPad</span>
 				</div>
 			</div>
@@ -1001,6 +1018,17 @@ const portfolioSchema = {
 						<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
 					</svg>
 					App Store
+				</a>
+				<a
+					href="https://play.google.com/store/apps/details?id=dev.tskulbru.linetris"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-gray-300 dark:border-gray-600 hover:border-green-600 hover:text-green-600 transition-colors"
+				>
+					<svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+						<path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/>
+					</svg>
+					Google Play
 				</a>
 			</div>
 		</article>
@@ -1089,6 +1117,7 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Platforms</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">Android</span>
 				</div>
 			</div>
 
@@ -1104,6 +1133,17 @@ const portfolioSchema = {
 						<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
 					</svg>
 					App Store
+				</a>
+				<a
+					href="https://play.google.com/store/apps/details?id=app.neimr.neimr"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-gray-300 dark:border-gray-600 hover:border-green-600 hover:text-green-600 transition-colors"
+				>
+					<svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+						<path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/>
+					</svg>
+					Google Play
 				</a>
 			</div>
 		</article>
@@ -1181,6 +1221,8 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Built with</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">SwiftUI</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Kotlin</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Jetpack Compose</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">SwiftData</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">RevenueCat</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">AdMob</span>
@@ -1193,6 +1235,7 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Platforms</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">Android</span>
 				</div>
 			</div>
 
@@ -1208,6 +1251,17 @@ const portfolioSchema = {
 						<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
 					</svg>
 					App Store
+				</a>
+				<a
+					href="https://play.google.com/store/apps/details?id=dev.tskulbru.biblewise"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-gray-300 dark:border-gray-600 hover:border-green-600 hover:text-green-600 transition-colors"
+				>
+					<svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+						<path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/>
+					</svg>
+					Google Play
 				</a>
 			</div>
 		</article>
@@ -1356,7 +1410,7 @@ const portfolioSchema = {
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
 								<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
 							</svg>
-							<span>Native Screen Time API</span>
+							<span>Native app blocking on iOS and Android</span>
 						</div>
 						<div class="flex items-center gap-2">
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -1399,6 +1453,8 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Built with</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">SwiftUI</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Kotlin</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Jetpack Compose</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">FamilyControls</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">WidgetKit</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Firebase</span>
@@ -1411,6 +1467,7 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Platforms</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">Android</span>
 				</div>
 			</div>
 
@@ -1426,6 +1483,17 @@ const portfolioSchema = {
 						<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
 					</svg>
 					App Store
+				</a>
+				<a
+					href="https://play.google.com/store/apps/details?id=dev.tskulbru.gracelock"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-gray-300 dark:border-gray-600 hover:border-green-600 hover:text-green-600 transition-colors"
+				>
+					<svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+						<path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/>
+					</svg>
+					Google Play
 				</a>
 			</div>
 		</article>
@@ -1520,6 +1588,7 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Platforms</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">Android</span>
 				</div>
 			</div>
 
@@ -1547,6 +1616,17 @@ const portfolioSchema = {
 					</svg>
 					App Store
 				</a>
+				<a
+					href="https://play.google.com/store/apps/details?id=com.myvisualroutine.app"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-gray-300 dark:border-gray-600 hover:border-green-600 hover:text-green-600 transition-colors"
+				>
+					<svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+						<path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/>
+					</svg>
+					Google Play
+				</a>
 			</div>
 		</article>
 
@@ -1554,7 +1634,7 @@ const portfolioSchema = {
 		<article class="mb-16">
 			<div class="border-b border-gray-200 dark:border-gray-700 pb-2 mb-6">
 				<h2 class="text-2xl font-bold">BuzzBlast</h2>
-				<p class="text-orange-600 font-medium">Turn your iPhone into the ultimate quiz game buzzer</p>
+				<p class="text-orange-600 font-medium">Turn your phone into the ultimate quiz game buzzer</p>
 			</div>
 
 			<!-- App Icon and Feature Highlights -->
@@ -1601,7 +1681,7 @@ const portfolioSchema = {
 			<!-- Description -->
 			<div class="text-sm space-y-4 mb-6">
 				<p>
-					<span class="font-bold text-orange-600">BuzzBlast</span> transforms your iPhone or iPad
+					<span class="font-bold text-orange-600">BuzzBlast</span> transforms your phone or tablet
 					into an interactive game show buzzer, perfect for trivia competitions, educational settings,
 					and social gaming. With minimal latency sound feedback and visual screen effects, it's
 					designed for competitive quizzing scenarios where every millisecond counts.
@@ -1628,6 +1708,7 @@ const portfolioSchema = {
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Platforms</h3>
 				<div class="flex flex-wrap gap-2">
 					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">Android</span>
 				</div>
 			</div>
 
@@ -1643,6 +1724,17 @@ const portfolioSchema = {
 						<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
 					</svg>
 					App Store
+				</a>
+				<a
+					href="https://play.google.com/store/apps/details?id=dev.tskulbru.buzzblast"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-gray-300 dark:border-gray-600 hover:border-green-600 hover:text-green-600 transition-colors"
+				>
+					<svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+						<path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/>
+					</svg>
+					Google Play
 				</a>
 			</div>
 		</article>
