@@ -1,0 +1,117 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Jarl: Viking Saga - Privacy Policy';
+const description = 'Privacy Policy for Jarl: Viking Saga - Viking idle strategy game';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Privacy Policy for Jarl: Viking Saga</h1>
+			<p class="text-sm text-gray-600 dark:text-gray-400">
+				Last updated: December 2, 2026
+			</p>
+
+			<h2>Overview</h2>
+			<p>
+				Jarl: Viking Saga ("Jarl", "we", "our", or "the app") is a single-player strategy game that works offline. Your jarl, village and progress are stored on your device only. There are no accounts, and we do not know who you are.
+			</p>
+
+			<h2>What We Collect</h2>
+
+			<h3>Anonymous Usage Data (Google Analytics for Firebase)</h3>
+			<p>
+				To understand how the game is played, we collect:
+			</p>
+			<ul>
+				<li>Which screens you open</li>
+				<li>How far you get, for example finishing the tutorial, sending your first raid or reaching a new rank</li>
+				<li>Device model, operating system, app version, language and country</li>
+				<li>A random install ID (not your name or email)</li>
+			</ul>
+
+			<h3>Crash Reports (Firebase Crashlytics)</h3>
+			<p>
+				When the app crashes it may send what went wrong, your device model, OS version, app version and an anonymous installation ID.
+			</p>
+
+			<h3>Ads (Google AdMob)</h3>
+			<p>
+				The game shows ads. Ads may use your device's advertising ID, your IP address and how you interact with an ad.
+			</p>
+			<ul>
+				<li><strong>On iPhone</strong>, the advertising ID (IDFA) is used only if you tap Allow when iOS asks whether Jarl may track you.</li>
+				<li><strong>In the EEA, the UK and Switzerland</strong>, we ask for your consent before ads use your data. You can change it at any time in the game.</li>
+				<li><strong>On Android</strong>, ads may use your Android advertising ID, which you can reset or delete in your device settings.</li>
+			</ul>
+			<p>
+				Ads never change the game's outcomes. They only save waiting time, and most ads are ones you choose to watch.
+			</p>
+
+			<h3>Ad Measurement (Meta)</h3>
+			<p>
+				We advertise Jarl on Facebook and Instagram. The app includes the Meta (Facebook) SDK to measure those ads. Meta receives that the app was installed or opened and a few progress events (finishing the tutorial, reaching a new rank, creating your jarl), together with the advertising ID when you have allowed it. On iOS, if you do not allow tracking, no advertising ID is sent. The app does not use Facebook Login.
+			</p>
+
+			<h2>What We Don't Collect</h2>
+			<ul>
+				<li>Your name, email or phone number</li>
+				<li>Your precise location</li>
+				<li>Your contacts or photos</li>
+				<li>Anything you type, except your jarl's name, which stays on your device</li>
+			</ul>
+
+			<h2>Why</h2>
+			<p>
+				To fix crashes, to understand how the game is played so we can improve it, and to pay for the game with ads. We do not sell data.
+			</p>
+
+			<h2>Third-Party Services</h2>
+			<ul>
+				<li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase</a> - Analytics and crash reporting</li>
+				<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google AdMob</a> - Ads</li>
+				<li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta</a> - Advertising measurement</li>
+			</ul>
+			<p>
+				These companies process data under their own privacy policies and may store it outside your country under standard contractual protections.
+			</p>
+
+			<h2>Your Choices</h2>
+			<ul>
+				<li>In the game: Settings &rarr; "Share anonymous usage data" to stop analytics</li>
+				<li>In the game: Settings &rarr; "Privacy &amp; ads" to change your ad consent (where it applies)</li>
+				<li>On iOS: Settings &rarr; Privacy &amp; Security &rarr; Tracking, to allow or stop tracking for Jarl</li>
+				<li>On Android: Settings &rarr; Privacy &rarr; Ads (or Settings &rarr; Google &rarr; Ads), to reset or delete your advertising ID</li>
+			</ul>
+
+			<h3>Deleting Your Data</h3>
+			<p>
+				Jarl has no accounts. Your game lives on your device and is removed when you delete the app. Because the data above is anonymous and not linked to you, we cannot look up or delete data about a single person; resetting or deleting your advertising ID breaks the link to ad data. If you have a Facebook or Instagram account, you can view and clear activity that apps have shared with Meta in Accounts Center under "Your activity off Meta technologies".
+			</p>
+
+			<h2>Children's Privacy</h2>
+			<p>
+				Jarl is not directed at children under 13, and we do not knowingly collect personal information from children under 13.
+			</p>
+
+			<h2>Changes to This Policy</h2>
+			<p>
+				We will update this page when the game changes and change the "Last updated" date at the top.
+			</p>
+
+			<h2>Contact</h2>
+			<p>
+				If you have questions about this Privacy Policy or how Jarl handles data, please contact us at <a href="mailto:jarl@tskulbru.dev">jarl@tskulbru.dev</a>.
+			</p>
+
+			<div class="mt-12 p-6 bg-gray-100 dark:bg-gray-800 rounded-lg">
+				<p class="text-sm text-center text-gray-600 dark:text-gray-400">
+					<a href="/" class="hover:text-orange-600 transition-colors">&larr; Back to tskulbru.dev</a> |
+					<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer" class="hover:text-orange-600 transition-colors">Terms of Use (EULA)</a>
+				</p>
+			</div>
+		</article>
+	</Section>
+</Base>
