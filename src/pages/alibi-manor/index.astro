@@ -1,0 +1,43 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Alibi Manor: Murder Sudoku - Support';
+const description = 'Alibi Manor is a cozy murder mystery logic puzzle. Help, contact and policies.';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Alibi Manor: Murder Sudoku</h1>
+
+			<p>
+				A cozy 1930s country-house murder mystery, played as a logic puzzle. Place every suspect on the plan of the manor so that every alibi holds, then name the murderer. A new Daily Mystery every day.
+			</p>
+
+			<p><strong>Coming soon to the App Store and Google Play.</strong></p>
+
+			<h2>Support</h2>
+
+			<p>
+				Questions, bugs or a mystery that seems wrong? Email <a href="mailto:alibimanor@tskulbru.dev">alibimanor@tskulbru.dev</a>. Please include your device and, if it is about a puzzle, the mystery number or the date of the Daily Mystery.
+			</p>
+
+			<h3>Common questions</h3>
+
+			<ul>
+				<li><strong>How do I change my leaderboard name?</strong> Open the leaderboard and tap "Change", or go to Settings, Profile, Leaderboard name.</li>
+				<li><strong>How do I restore purchases?</strong> Settings, Purchases, Restore purchases. Use the same App Store or Google Play account you bought with.</li>
+				<li><strong>How do I turn on reminders?</strong> Settings, Reminders. If notifications are off for the app, the switch takes you to your phone's settings.</li>
+				<li><strong>How do I delete my data?</strong> Settings, Your data, Delete my data. This removes your profile and scores from our server.</li>
+			</ul>
+
+			<h2>Policies</h2>
+
+			<ul>
+				<li><a href="/alibi-manor/privacy">Privacy Policy</a></li>
+				<li><a href="/alibi-manor/terms">Terms of Use</a></li>
+			</ul>
+		</article>
+	</Section>
+</Base>
