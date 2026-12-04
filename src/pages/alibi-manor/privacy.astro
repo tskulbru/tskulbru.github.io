@@ -1,0 +1,198 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Alibi Manor - Privacy Policy';
+const description = 'Privacy Policy for Alibi Manor - logic puzzle murder mystery game';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Privacy Policy for Alibi Manor</h1>
+
+			<p class="text-sm text-gray-600 dark:text-gray-400">
+				Last updated: December 4, 2026
+			</p>
+
+			<p>
+				This policy explains what data the game "Alibi Manor" (the "app") collects, why, who receives it, and what choices you have. The app is published by <strong>tskulbru.dev</strong> ("we", "us"). Contact: <a href="mailto:alibimanor@tskulbru.dev">alibimanor@tskulbru.dev</a>. This policy is hosted at <a href="https://tskulbru.dev/alibi-manor/privacy">https://tskulbru.dev/alibi-manor/privacy</a>.
+			</p>
+
+			<h2>1. The short version</h2>
+
+			<ul>
+				<li>You do not need an account, name or email to play.</li>
+				<li>The app makes a random anonymous id and an alias for you. That is how we run leaderboards and challenges.</li>
+				<li>We use Google Firebase for analytics and crash reports, Google AdMob to show ads, and RevenueCat to handle purchases.</li>
+				<li>Advertising and tracking choices are yours. In the EEA and the UK we ask for consent before showing personalised ads or starting analytics that need it.</li>
+				<li>The app is for people aged 12 and over. It is not directed at children under 13.</li>
+				<li>You can delete your data from the app settings.</li>
+			</ul>
+
+			<h2>2. Who is responsible</h2>
+
+			<p>
+				tskulbru.dev is the controller of the data we collect through our own server. Google, RevenueCat and the app stores process data under their own terms, as described below. The publisher is T Skulbru Development (Norwegian sole proprietorship, org. no. 838751342).
+			</p>
+
+			<h2>3. What we collect and why</h2>
+
+			<h3>3.1 Data in our own service (our API)</h3>
+
+			<div class="overflow-x-auto"><table>
+			<thead><tr><th>Data</th><th>Why</th><th>Legal basis (GDPR)</th></tr></thead>
+			<tbody>
+			<tr><td>Anonymous player id (random, created on first launch)</td><td>Identify your profile on leaderboards, leagues and challenges</td><td>Contract: providing the game features you use</td></tr>
+			<tr><td>Alias (generated, you can edit it)</td><td>Shown to other players</td><td>Contract</td></tr>
+			<tr><td>Country (optional, from your device language and region setting)</td><td>Show a flag on leaderboards</td><td>Consent: you can leave it off</td></tr>
+			<tr><td>Daily Mystery results: score, time, hints, placements</td><td>Leaderboards and fairness checks</td><td>Contract; our legitimate interest in preventing cheating</td></tr>
+			<tr><td>League points, challenge data</td><td>Leagues and friend challenges</td><td>Contract</td></tr>
+			<tr><td>IP address and technical request data, kept in server logs for a limited time (30 days)</td><td>Security, abuse prevention, fixing faults</td><td>Legitimate interest</td></tr>
+			</tbody></table></div>
+
+			<p>
+				We do not collect your name, email address, phone number, contacts, photos, precise location, microphone or camera data.
+			</p>
+
+			<p>
+				Your game progress (solved levels, settings, hints) stays on your device unless a future version offers cloud save. If it does, this policy will be updated first.
+			</p>
+
+			<h3>3.2 Firebase Analytics (Google)</h3>
+
+			<p>
+				Google Firebase Analytics records how the app is used: events such as starting and finishing a puzzle, using a hint, viewing an offer, and errors; and information about the device such as model, operating system version, app version, language and approximate location derived from the IP address. It uses an app instance identifier, and we set the anonymous player id as a user id. We use this to understand which parts of the game work and to improve it. We run experiments (for example, testing two hint amounts) with Firebase Remote Config, which receives the same kind of technical data to choose the setting for your install.
+			</p>
+
+			<p>
+				In the EEA and the UK we ask for your consent for analytics and advertising storage as required, and the app respects your choice.
+			</p>
+
+			<h3>3.3 Firebase Crashlytics (Google)</h3>
+
+			<p>
+				If the app crashes, Crashlytics receives a crash report: the stack trace, device model, operating system version, memory and storage state, app version, and an install id. We use it to fix crashes.
+			</p>
+
+			<h3>3.4 Google AdMob and the Google consent tool</h3>
+
+			<p>
+				The app shows ads from Google AdMob and its partners. AdMob and its partners may use your device's advertising identifier, IP address, device information and your interactions with ads to show and measure ads, to prevent fraud, and, if you allow it, to personalise ads. Ad partners can receive this data. Google describes its practices at <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.
+			</p>
+
+			<p>
+				On first launch (where required) a consent message built with Google's User Messaging Platform asks about personalised ads. You can reopen it any time from Settings, "Privacy choices". If you decline, you may still see ads, but they will be non-personalised.
+			</p>
+
+			<p>
+				<strong>iOS:</strong> after the tutorial we may ask for permission to track you across other companies' apps and websites (App Tracking Transparency). If you say no, the app works the same and the advertising identifier is not available to us or to ad partners.
+			</p>
+
+			<p>
+				<strong>Android:</strong> you can reset or delete your advertising id in the system settings.
+			</p>
+
+			<p>
+				You can remove interstitial ads by buying "Remove ads" in the app. Rewarded ads are always optional.
+			</p>
+
+			<h3>3.5 RevenueCat and the app stores</h3>
+
+			<p>
+				Purchases are processed by Apple or Google. We use RevenueCat to check purchases and unlock what you bought. RevenueCat receives your anonymous player id, receipts and purchase history, product ids, price and currency, store country, app version and device data and IP address. We never receive your payment details.
+			</p>
+
+			<h3>3.6 Notifications</h3>
+
+			<p>
+				Reminders (for the daily puzzle) are scheduled on your device. They need your permission and can be turned off in the app or in system settings. We do not send push notifications from a server in this version. If we add them, we will update this policy.
+			</p>
+
+			<h2>4. Who receives your data</h2>
+
+			<div class="overflow-x-auto"><table>
+			<thead><tr><th>Recipient</th><th>Role</th><th>Where</th></tr></thead>
+			<tbody>
+			<tr><td>Our hosting provider, Hetzner (servers in the EU), hosting our API at alibi-api.tskulbru.dev</td><td>Processor, hosts our API and database</td><td>EU</td></tr>
+			<tr><td>Google (Firebase, AdMob, UMP)</td><td>Processor for Firebase; independent controller for some advertising purposes</td><td>Global, including the US</td></tr>
+			<tr><td>RevenueCat</td><td>Processor</td><td>US</td></tr>
+			<tr><td>Apple, Google Play</td><td>Independent controllers for the store and payments</td><td>Global</td></tr>
+			<tr><td>Other players</td><td>See your alias, country flag and scores on leaderboards and challenges</td><td>—</td></tr>
+			<tr><td>Authorities</td><td>Only if the law requires it</td><td>—</td></tr>
+			</tbody></table></div>
+
+			<p>
+				We do not sell your personal data.
+			</p>
+
+			<h2>5. International transfers</h2>
+
+			<p>
+				Some providers are in the US or other countries outside the EEA. They rely on the EU-US Data Privacy Framework certification or on Standard Contractual Clauses, as described in their own terms.
+			</p>
+
+			<h2>6. How long we keep data</h2>
+
+			<div class="overflow-x-auto"><table>
+			<thead><tr><th>Data</th><th>Retention</th></tr></thead>
+			<tbody>
+			<tr><td>Profile, scores, league and challenge data</td><td>Until you delete your data, or 24 months after your last use</td></tr>
+			<tr><td>Server logs</td><td>30 days</td></tr>
+			<tr><td>Analytics and crash data</td><td>According to Firebase settings: 14 months for analytics user-level data, shorter for crash reports</td></tr>
+			<tr><td>Purchase records</td><td>As long as needed for your purchases to work and for legal accounting duties</td></tr>
+			</tbody></table></div>
+
+			<h2>7. Your rights</h2>
+
+			<p>
+				Under the GDPR (EEA and UK) and similar laws you can ask for access to your data, correction, deletion, restriction, a copy in a usable format (portability), and you can object to processing based on legitimate interest. You can withdraw consent at any time without affecting earlier processing. You can complain to your local data protection authority.
+			</p>
+
+			<p>
+				To exercise these rights:
+			</p>
+
+			<ul>
+				<li><strong>Delete your data in the app:</strong> Settings, "Delete my data". This removes your profile and every server record linked to your anonymous id, including challenges, traces and results. Analytics and crash data at Google is not linked to a name and expires on its normal schedule; the in-app deletion also asks Firebase to stop linking the player id to the install.</li>
+				<li><strong>Or write to</strong> <a href="mailto:alibimanor@tskulbru.dev">alibimanor@tskulbru.dev</a> with your anonymous player id (shown in Settings, "About"). We answer within one month.</li>
+				<li><strong>Deletion without the app:</strong> write to <a href="mailto:alibimanor@tskulbru.dev">alibimanor@tskulbru.dev</a> as described above.</li>
+			</ul>
+
+			<p>
+				US state residents (California and others) may also have the right to know, delete, correct and opt out of sale or sharing of personal data. We do not sell data. Interest-based advertising can count as "sharing" under some state laws; use "Privacy choices" in Settings to opt out.
+			</p>
+
+			<h2>8. Children</h2>
+
+			<p>
+				The app is for people aged 12 and over. It is not directed at children under 13, and we do not knowingly collect personal data from children under 13. If you are a parent or guardian and believe a child under 13 has used the app, write to <a href="mailto:alibimanor@tskulbru.dev">alibimanor@tskulbru.dev</a> and we will delete the data. In the EEA the age of digital consent differs by country (13 to 16); where it is higher than 12, a person under that age needs a parent's or guardian's permission to use features that rely on consent, and we ask you to say no to optional consent unless you have it.
+			</p>
+
+			<h2>9. Security</h2>
+
+			<p>
+				Data is sent over HTTPS. Access to our servers is limited. The app stores your session token in the device's secure storage. No system is perfectly secure, and we cannot promise it.
+			</p>
+
+			<h2>10. Changes</h2>
+
+			<p>
+				We will post changes on this page and change the date. For material changes, we will tell you in the app.
+			</p>
+
+			<h2>11. Contact</h2>
+
+			<p>
+				<a href="mailto:alibimanor@tskulbru.dev">alibimanor@tskulbru.dev</a><br />tskulbru.dev
+			</p>
+
+			<div class="mt-12 p-6 bg-gray-100 dark:bg-gray-800 rounded-lg">
+				<p class="text-sm text-center text-gray-600 dark:text-gray-400">
+					<a href="/" class="hover:text-orange-600 transition-colors">&larr; Back to tskulbru.dev</a> |
+					<a href="/alibi-manor/terms" class="hover:text-orange-600 transition-colors">Terms of Use</a>
+				</p>
+			</div>
+		</article>
+	</Section>
+</Base>
