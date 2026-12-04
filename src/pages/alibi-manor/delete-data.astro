@@ -1,0 +1,36 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Alibi Manor - Delete your data';
+const description = 'How to delete your Alibi Manor profile, scores and leaderboard name.';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Delete your Alibi Manor data</h1>
+
+			<h2>In the app (fastest)</h2>
+			<p>Open Alibi Manor, go to <strong>Settings → Your data → Delete my data</strong> and confirm. This removes your profile, your leaderboard name and your daily scores from our server straight away, and resets the game on your device.</p>
+
+			<h2>If you no longer have the app</h2>
+			<p>Email <a href="mailto:alibimanor@tskulbru.dev?subject=Delete%20my%20Alibi%20Manor%20data">alibimanor@tskulbru.dev</a> with the subject "Delete my Alibi Manor data". Include your leaderboard name and roughly when you last played, so we can find your profile. We delete it within 30 days and reply when it is done.</p>
+
+			<h2>What is deleted</h2>
+			<ul>
+				<li>Your anonymous player profile and leaderboard name.</li>
+				<li>Your daily scores and times.</li>
+			</ul>
+
+			<h2>What is kept</h2>
+			<ul>
+				<li>Server logs with IP addresses, kept for up to 30 days for security, then deleted.</li>
+				<li>Purchase records held by Apple or Google, and the purchase receipts our payment processor (RevenueCat) needs for accounting and to restore purchases. Ask us and we will also remove your RevenueCat record.</li>
+				<li>Anonymous analytics and crash reports held by Google Firebase, kept according to Google's retention settings.</li>
+			</ul>
+
+			<p>See the <a href="/alibi-manor/privacy">Privacy Policy</a> for details.</p>
+		</article>
+	</Section>
+</Base>
