@@ -1,0 +1,82 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Jarl: Viking Saga - Support';
+const description = 'Help and support for Jarl: Viking Saga, a single-player Viking idle strategy game.';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Jarl: Viking Saga Support</h1>
+			<p class="text-lg text-gray-600 dark:text-gray-400">
+				Help for Jarl: Viking Saga. Build your steading, send your longships and found a dynasty.
+			</p>
+
+			<h2>Frequently Asked Questions</h2>
+
+			<h3>Where is my progress saved?</h3>
+			<p>
+				Your saga is saved on your device. There is no account and no cloud save yet. If you delete the app,
+				your progress is deleted too. Moving to a new phone through a full device backup and restore keeps it.
+			</p>
+
+			<h3>Does the game work offline?</h3>
+			<p>
+				Yes. Jarl is single-player and plays fully offline. You only need a connection for purchases and optional ads.
+			</p>
+
+			<h3>What do purchases give me?</h3>
+			<p>
+				Every purchase saves time and never changes outcomes. Raid odds, Renown, Legacy and losses are the same
+				for everyone. The Market sells boosts such as double production for a few hours, finishing buildings now,
+				Fair Winds and a chest of Silver.
+				These are consumable: each one is used up when you use it, so there is nothing to restore on another device.
+			</p>
+
+			<h3>I paid but did not get my item</h3>
+			<ol>
+				<li>Make sure you have a network connection and restart the game. Unfinished purchases are delivered when the game starts.</li>
+				<li>If it is still missing, email us with the date of the purchase and the order ID from your receipt.</li>
+			</ol>
+
+			<h3>How do I request a refund?</h3>
+			<p>
+				Refunds are handled by the store you bought from:
+				<a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">Apple (reportaproblem.apple.com)</a> or
+				<a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play</a>.
+			</p>
+
+			<h3>How do I change the language?</h3>
+			<p>
+				The game follows your device language: English, French, Spanish, Portuguese, Brazilian Portuguese or Norwegian.
+				You can also pick a language in Settings, under Language.
+			</p>
+
+			<h3>How do I start over?</h3>
+			<p>
+				Open Settings and choose New game. This erases your current saga.
+			</p>
+
+			<h3>Ads and privacy</h3>
+			<p>
+				Rewarded ads are optional, and there are occasional short ad breaks. You can change your ad consent
+				any time in Settings, under Privacy &amp; ads. See the <a href="/apps/jarl-privacy/">privacy policy</a>.
+			</p>
+
+			<h2>Contact</h2>
+			<p>
+				Found a bug or have an idea? Email <a href="mailto:jarl@tskulbru.dev">jarl@tskulbru.dev</a>.
+				Include your device model and the app version from Settings.
+			</p>
+
+			<div class="mt-12 p-6 bg-gray-100 dark:bg-gray-800 rounded-lg">
+				<p class="text-sm text-center text-gray-600 dark:text-gray-400">
+					<a href="/" class="hover:text-orange-600 transition-colors">← Back to tskulbru.dev</a> |
+					<a href="/apps/jarl-privacy/" class="hover:text-orange-600 transition-colors">Privacy Policy</a>
+				</p>
+			</div>
+		</article>
+	</Section>
+</Base>
