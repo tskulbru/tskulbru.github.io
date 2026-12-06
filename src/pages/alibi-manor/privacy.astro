@@ -12,7 +12,7 @@ const description = 'Privacy Policy for Alibi Manor - logic puzzle murder myster
 			<h1>Privacy Policy for Alibi Manor</h1>
 
 			<p class="text-sm text-gray-600 dark:text-gray-400">
-				Last updated: December 4, 2026 (Meta app events added)
+				Last updated: December 6, 2026 (optional cloud save with Game Center added)
 			</p>
 
 			<p>
@@ -23,6 +23,7 @@ const description = 'Privacy Policy for Alibi Manor - logic puzzle murder myster
 
 			<ul>
 				<li>You do not need an account, name or email to play.</li>
+				<li>If you are signed in to Game Center, the app backs up your progress to our server so you can get it back on a new device. You can play without it.</li>
 				<li>The app makes a random anonymous id and an alias for you. That is how we run the daily leaderboard.</li>
 				<li>We use Google Firebase for analytics and crash reports, Google AdMob to show ads, RevenueCat to handle purchases, and Meta to measure our ads on Facebook and Instagram.</li>
 				<li>Advertising and tracking choices are yours. In the EEA and the UK we ask for consent before showing personalised ads or starting analytics that need it.</li>
@@ -46,6 +47,8 @@ const description = 'Privacy Policy for Alibi Manor - logic puzzle murder myster
 			<tr><td>Anonymous player id (random, created on first launch)</td><td>Identify your profile on the daily leaderboard</td><td>Contract: providing the game features you use</td></tr>
 			<tr><td>Alias (generated, you can edit it)</td><td>Shown to other players</td><td>Contract</td></tr>
 			<tr><td>Daily Mystery results: score, time, hints, placements</td><td>Leaderboards and fairness checks</td><td>Contract; our legitimate interest in preventing cheating</td></tr>
+			<tr><td>Game Center player id (only if you are signed in to Game Center); we store a one-way hash of it, not the id itself</td><td>Find your profile again on a new device</td><td>Contract</td></tr>
+			<tr><td>Saved game progress: solved levels and scores, daily results, XP, hint balance, stats, game settings (only while linked to Game Center)</td><td>Cloud save and restore</td><td>Contract</td></tr>
 			<tr><td>IP address and technical request data, kept in server logs for a limited time (30 days)</td><td>Security, abuse prevention, fixing faults</td><td>Legitimate interest</td></tr>
 			</tbody></table></div>
 
@@ -54,7 +57,7 @@ const description = 'Privacy Policy for Alibi Manor - logic puzzle murder myster
 			</p>
 
 			<p>
-				Your game progress (solved levels, settings, hints) stays on your device unless a future version offers cloud save. If it does, this policy will be updated first.
+				If you are not signed in to Game Center, your game progress (solved levels, settings, hints) stays on your device and is never sent to our server. If you are, the app uses Game Center only to confirm who you are: Apple signs your player id, our server checks that signature, and the save is linked to your profile. We do not receive your Apple ID, name, email or friends list. Signing out of Game Center stops new backups; deleting your data (section 7) removes the saved progress and the link.
 			</p>
 
 			<h3>3.2 Firebase Analytics (Google)</h3>
