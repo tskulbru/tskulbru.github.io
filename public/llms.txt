@@ -31,7 +31,9 @@ Technical deep-dives on cloud-native architecture, DevOps practices, and mobile 
 - What is fitSystemWindows: https://tskulbru.dev/posts/what-is-and-how-do-i-even-fitsystemwindows/
 
 ### Portfolio
-16 apps and projects: https://tskulbru.dev/portfolio/
+18 apps and projects: https://tskulbru.dev/portfolio/
+- Alibi Manor: Cozy murder sudoku, place every suspect so each alibi holds and name the murderer; three daily mysteries (iOS, Android, Flutter, Go): https://apps.apple.com/us/app/alibi-manor-murder-sudoku/id6842963010 — Google Play: https://play.google.com/store/apps/details?id=dev.tskulbru.alibiGrid
+- Jarl: Viking Saga: Single-player idle Viking strategy, build a steading, raid and trade the real Viking world, pass the saga to an heir; no pay to win (iOS, Android, Flutter): https://apps.apple.com/us/app/jarl-viking-saga/id6841994102 — Google Play: https://play.google.com/store/apps/details?id=dev.tskulbru.jarl
 - follow.fast: Social media posts made from your real app screens and notifications, auto-published to TikTok, Instagram, Facebook, Threads and Bluesky (Next.js, Postgres, Playwright, Claude AI) — private beta: https://follow.fast
 - Puddlekin: Shared baby tracker for feeds, sleep and diapers, invite every caregiver to the same log; records care, never prescribes it (iOS, SwiftUI, SwiftData, Firebase): https://puddlekin.app
 - Gutrude: Poop tracker and trigger food log, blame a food and your cranky gut keeps score; on-device, a record for your doctor or dietitian (iOS, Android): https://gutrude.com — Google Play: https://play.google.com/store/apps/details?id=dev.tskulbru.gutrude
