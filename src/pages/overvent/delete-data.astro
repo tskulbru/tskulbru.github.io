@@ -1,0 +1,40 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Overvent - Delete your data';
+const description = 'How to delete your Overvent data, reset your advertising id and request deletion of analytics data.';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Delete your Overvent data</h1>
+
+			<p>Overvent has no account, no login and no server profile. Your reactor and progress are stored on your device only.</p>
+
+			<h2>Data on your device</h2>
+			<p>Uninstalling Overvent removes your save from the device. If your phone's own backup (iCloud or Google backup) includes the app, a reinstall may restore it; delete that backup in your phone's settings if you want it gone.</p>
+
+			<h2>Analytics, crash and purchase data</h2>
+			<p>We hold no name or email for you, so we cannot look you up by person. The data described in the <a href="/overvent/privacy">Privacy Policy</a> is tied to random ids for your install or device. To have the data for your install removed, email <a href="mailto:support-overvent@tskulbru.dev?subject=Delete%20my%20Overvent%20data">support-overvent@tskulbru.dev</a> with the subject "Delete my Overvent data", and say which device and platform you used and roughly when you last played. If you can, include your RevenueCat app user id or the order/transaction id of a purchase so we can find your purchase record. We reply within one month.</p>
+
+			<h2>Reset your advertising id</h2>
+			<ul>
+				<li><strong>iPhone and iPad:</strong> Settings, Privacy &amp; Security, Tracking, and switch off "Allow Apps to Request to Track" or turn off Overvent. Overvent only uses the advertising id if you allowed tracking.</li>
+				<li><strong>Android:</strong> Settings, Privacy, Ads, then "Delete advertising ID" (or "Reset advertising ID").</li>
+				<li><strong>In the app:</strong> Settings, Privacy &amp; ads, to change your ad consent where it applies.</li>
+			</ul>
+			<p>Resetting or deleting the advertising id, and uninstalling the app, breaks the link between past ad data and your device.</p>
+
+			<h2>What may be kept</h2>
+			<ul>
+				<li>Purchase records held by Apple or Google, and the purchase receipts our payment processor (RevenueCat) needs for accounting and to restore purchases. Ask us and we will also remove your RevenueCat record where the law allows.</li>
+				<li>Anonymous analytics and crash reports held by Google Firebase, kept according to Google's retention settings.</li>
+				<li>Data already received by Google AdMob and Meta for advertising and ad measurement, which they handle under their own privacy policies.</li>
+			</ul>
+
+			<p>See the <a href="/overvent/privacy">Privacy Policy</a> for details.</p>
+		</article>
+	</Section>
+</Base>
