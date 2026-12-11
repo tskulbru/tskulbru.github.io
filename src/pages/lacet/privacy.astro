@@ -24,7 +24,7 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			<ul>
 				<li>You do not need an account, name or email to play. There is no Lacet server: we run no backend and keep no player database.</li>
 				<li>Your progress, settings and Greenhouse collection live on your device. If you are signed in to Game Center (iPhone and iPad) or Google Play Games (Android), the app also keeps one backup copy of your progress in your own Apple or Google account, so you can restore it on a new device.</li>
-				<li>We use Google Firebase for analytics and crash reports, Google AdMob to show ads, and RevenueCat to handle purchases.</li>
+				<li>We use Google Firebase for analytics and crash reports, Google AdMob to show ads, RevenueCat to handle purchases, and Meta to measure our ads on Facebook and Instagram.</li>
 				<li>Ads and tracking are your choice. Where the law asks for it we ask for your consent first, and on iPhone the app asks permission before it can use the advertising identifier. The game plays the same whatever you choose.</li>
 				<li>One purchase (Lacet Premium) removes every ad.</li>
 				<li>The app is not directed at children under 13.</li>
@@ -93,13 +93,19 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 				Purchases are processed by Apple or Google. We use RevenueCat to check purchases and unlock what you bought (Lacet Premium and the Ink pack). RevenueCat receives a random anonymous app user id, receipts and purchase history, product ids, price and currency, store country, app version and device data and IP address. We never receive your payment details.
 			</p>
 
-			<h3>3.8 Reminders</h3>
+			<h3>3.8 Meta (Facebook) app events</h3>
+
+			<p>
+				We use the Meta (Facebook) SDK to measure whether our ads on Facebook and Instagram lead to installs and purchases. It does not start until the consent message has been handled; where the consent message is shown (for example in the EU, EEA and UK), it only runs if you agree there. When it runs, Meta receives app events (the app was opened, the tutorial was finished, a number of levels was solved), an anonymous Meta id, device and app information and IP address. On iOS, Meta receives the advertising identifier only if you allow tracking (App Tracking Transparency). Purchase events (product, price and currency) are sent to Meta through RevenueCat. We do not use Facebook Login and do not receive your Facebook profile. Meta is an independent controller for its own advertising purposes; see <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">https://www.facebook.com/privacy/policy</a>.
+			</p>
+
+			<h3>3.9 Reminders</h3>
 
 			<p>
 				The optional Daily reminder is scheduled on your device as local notifications. It needs your permission and can be turned off in Settings or in system settings. Lacet sends no push notifications from a server.
 			</p>
 
-			<h3>3.9 Ratings and sharing</h3>
+			<h3>3.10 Ratings and sharing</h3>
 
 			<p>
 				When the app asks for a rating it uses Apple's or Google's own review sheet; we do not receive your answer except as the store shows it. The Daily share card is created on your device and goes only where you send it with the system share sheet.
@@ -120,6 +126,7 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			<tbody>
 			<tr><td>Google (Firebase, AdMob, UMP)</td><td>Processor for Firebase; independent controller for some advertising purposes</td><td>Global, including the US</td></tr>
 			<tr><td>RevenueCat</td><td>Processor</td><td>US</td></tr>
+			<tr><td>Meta Platforms (Meta SDK, Conversions API)</td><td>Independent controller for ad measurement</td><td>Global, including the US</td></tr>
 			<tr><td>Apple (Game Center, iCloud, App Store) and Google (Play Games, Google Play)</td><td>Independent controllers for the store, payments and the saved game</td><td>Global</td></tr>
 			<tr><td>Authorities</td><td>Only if the law requires it</td><td></td></tr>
 			</tbody></table></div>
