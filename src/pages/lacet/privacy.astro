@@ -1,0 +1,184 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Lacet - Privacy Policy';
+const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Privacy Policy for Lacet</h1>
+
+			<p class="text-sm text-gray-600 dark:text-gray-400">
+				Last updated: December 11, 2026
+			</p>
+
+			<p>
+				This policy explains what data the game "Lacet" (the "app") collects, why, who receives it and what choices you have. The app is published by <strong>tskulbru.dev</strong> ("we", "us"). Contact: <a href="mailto:lacet@tskulbru.dev">lacet@tskulbru.dev</a>. This policy is hosted at <a href="https://tskulbru.dev/lacet/privacy">https://tskulbru.dev/lacet/privacy</a>.
+			</p>
+
+			<h2>1. The short version</h2>
+
+			<ul>
+				<li>You do not need an account, name or email to play. There is no Lacet server: we run no backend and keep no player database.</li>
+				<li>Your progress, settings and Greenhouse collection live on your device. If you are signed in to Game Center (iPhone and iPad) or Google Play Games (Android), the app also keeps one backup copy of your progress in your own Apple or Google account, so you can restore it on a new device.</li>
+				<li>We use Google Firebase for analytics and crash reports, Google AdMob to show ads, and RevenueCat to handle purchases.</li>
+				<li>Ads and tracking are your choice. Where the law asks for it we ask for your consent first, and on iPhone the app asks permission before it can use the advertising identifier. The game plays the same whatever you choose.</li>
+				<li>One purchase (Lacet Premium) removes every ad.</li>
+				<li>The app is not directed at children under 13.</li>
+			</ul>
+
+			<h2>2. Who is responsible</h2>
+
+			<p>
+				tskulbru.dev is the controller for the data described here that we receive. Google, RevenueCat, Apple and Google Play process data under their own terms, described below. The publisher is T Skulbru Development (Norwegian sole proprietorship, org. no. 838751342).
+			</p>
+
+			<h2>3. What we collect and why</h2>
+
+			<h3>3.1 Data that stays on your device</h3>
+
+			<p>
+				Solved levels, stars, Daily results and streaks, hints, settings, your Greenhouse and Studio selections, and the reminder schedule. We never receive this unless you use cloud save (3.2).
+			</p>
+
+			<h3>3.2 Cloud save (Game Center, iCloud, Google Play Games)</h3>
+
+			<p>
+				When you are signed in to Game Center (iOS) or Google Play Games (Android), Lacet stores one saved game named <code>lacet-save</code> in your Apple (iCloud) or Google account. It contains your progress (solved levels and stars, Daily results, hint counts, unlocked Greenhouse items, selections and settings). It goes to Apple or Google, not to us, and we cannot read it. Sign-in is optional, the game is fully playable without it, and you can delete the saved game in Game Center, iCloud or Play Games settings. Purchases are not part of the save; they are restored through the store.
+			</p>
+
+			<h3>3.3 Firebase Analytics (Google)</h3>
+
+			<p>
+				Firebase Analytics records how the app is used: events such as starting or finishing a level, a Daily, using a hint, opening an offer, purchases and ad events; and device and app information such as model, operating system version, app version, language and approximate location derived from the IP address. It uses an app instance identifier. We use this to understand which parts of the game work and to improve them. In the EEA, the UK and Switzerland analytics follow your choice in the consent message.
+			</p>
+
+			<h3>3.4 Firebase Crashlytics (Google)</h3>
+
+			<p>
+				If the app crashes, Crashlytics receives a crash report: stack trace, device model, operating system version, memory and storage state, app version and an install id. We use it to fix crashes.
+			</p>
+
+			<h3>3.5 Firebase Remote Config (Google)</h3>
+
+			<p>
+				Remote Config sends the app a few settings (for example how often an ad may appear and how many hints an ad gives). It receives the app instance id, app version, language, platform and country to choose the settings.
+			</p>
+
+			<h3>3.6 Google AdMob and the Google consent tool</h3>
+
+			<p>
+				The free version shows ads from Google AdMob and its partners. AdMob and its partners may use your device's advertising identifier, IP address, device information and your interactions with ads to show and measure ads, prevent fraud and, if you allow it, personalise ads. Google describes this at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.
+			</p>
+
+			<p>
+				Where required (EEA, UK, Switzerland) a consent message built with Google's User Messaging Platform appears early in play, before the first ad request. You can reopen it any time in Settings, "Privacy choices". If you decline you may still see ads, but they are not personalised.
+			</p>
+
+			<p>
+				<strong>iPhone and iPad:</strong> after you have played for a while, Lacet explains why it asks, then shows Apple's App Tracking Transparency prompt. If you say no, the advertising identifier is not available to us or to ad partners and the game works the same.<br />
+				<strong>Android:</strong> you can reset or delete your advertising id in the system settings.
+			</p>
+
+			<p>
+				Ad content is limited to a family-friendly rating. Lacet Premium removes all ads, including the optional rewarded ads.
+			</p>
+
+			<h3>3.7 RevenueCat and the app stores</h3>
+
+			<p>
+				Purchases are processed by Apple or Google. We use RevenueCat to check purchases and unlock what you bought (Lacet Premium and the Ink pack). RevenueCat receives a random anonymous app user id, receipts and purchase history, product ids, price and currency, store country, app version and device data and IP address. We never receive your payment details.
+			</p>
+
+			<h3>3.8 Reminders</h3>
+
+			<p>
+				The optional Daily reminder is scheduled on your device as local notifications. It needs your permission and can be turned off in Settings or in system settings. Lacet sends no push notifications from a server.
+			</p>
+
+			<h3>3.9 Ratings and sharing</h3>
+
+			<p>
+				When the app asks for a rating it uses Apple's or Google's own review sheet; we do not receive your answer except as the store shows it. The Daily share card is created on your device and goes only where you send it with the system share sheet.
+			</p>
+
+			<p>
+				We do not use Facebook, Meta or any other advertising or attribution SDK.
+			</p>
+
+			<p>
+				We do not collect your name, email address, phone number, contacts, photos, precise location, microphone or camera data.
+			</p>
+
+			<h2>4. Who receives data</h2>
+
+			<div class="overflow-x-auto"><table>
+			<thead><tr><th>Recipient</th><th>Role</th><th>Where</th></tr></thead>
+			<tbody>
+			<tr><td>Google (Firebase, AdMob, UMP)</td><td>Processor for Firebase; independent controller for some advertising purposes</td><td>Global, including the US</td></tr>
+			<tr><td>RevenueCat</td><td>Processor</td><td>US</td></tr>
+			<tr><td>Apple (Game Center, iCloud, App Store) and Google (Play Games, Google Play)</td><td>Independent controllers for the store, payments and the saved game</td><td>Global</td></tr>
+			<tr><td>Authorities</td><td>Only if the law requires it</td><td></td></tr>
+			</tbody></table></div>
+
+			<p>We do not sell your personal data.</p>
+
+			<h2>5. International transfers</h2>
+
+			<p>
+				Some providers are in the US or other countries outside the EEA. They rely on the EU-US Data Privacy Framework or on Standard Contractual Clauses, as described in their own terms.
+			</p>
+
+			<h2>6. How long data is kept</h2>
+
+			<div class="overflow-x-auto"><table>
+			<thead><tr><th>Data</th><th>Retention</th></tr></thead>
+			<tbody>
+			<tr><td>Analytics (Firebase)</td><td>Per Firebase settings: 14 months for user-level data, then aggregates</td></tr>
+			<tr><td>Crash reports</td><td>Per Firebase: about 90 days</td></tr>
+			<tr><td>Purchase records (RevenueCat)</td><td>As long as needed for your purchases to work and for legal accounting duties</td></tr>
+			<tr><td>Saved game in iCloud or Play Games</td><td>Until you delete it</td></tr>
+			</tbody></table></div>
+
+			<h2>7. Your rights</h2>
+
+			<p>
+				Under the GDPR (EEA and UK) and similar laws you can ask for access to your data, correction, deletion, restriction and portability, and object to processing based on legitimate interest. You can withdraw consent at any time. You can complain to your local data protection authority. Write to <a href="mailto:lacet@tskulbru.dev">lacet@tskulbru.dev</a>; we answer within one month. Because we hold only random identifiers, we may ask you to send the anonymous app user id shown in Settings, "About". Deleting the app and resetting your advertising id in system settings ends new data collection. US state residents may also have rights to know, delete, correct and opt out of sale or sharing; we do not sell data, and "Privacy choices" in Settings opts you out of personalised ads.
+			</p>
+
+			<h2>8. Children</h2>
+
+			<p>
+				Lacet is a general audience puzzle game. It is not directed at children under 13 and we do not knowingly collect personal data from them. If you believe a child has used the app, write to <a href="mailto:lacet@tskulbru.dev">lacet@tskulbru.dev</a> and we will delete what we can find.
+			</p>
+
+			<h2>9. Security</h2>
+
+			<p>
+				Data is sent over HTTPS. No system is perfectly secure, and we cannot promise it.
+			</p>
+
+			<h2>10. Changes</h2>
+
+			<p>
+				We will post changes on this page and change the date. For material changes we will tell you in the app.
+			</p>
+
+			<h2>11. Contact</h2>
+
+			<p>
+				<a href="mailto:lacet@tskulbru.dev">lacet@tskulbru.dev</a><br />tskulbru.dev
+			</p>
+
+			<div class="mt-12 p-6 bg-gray-100 dark:bg-gray-800 rounded-lg">
+				<p class="text-sm text-center text-gray-600 dark:text-gray-400">
+					<a href="/lacet/" class="hover:text-orange-600 transition-colors">&larr; Back to Lacet</a> |
+					<a href="/lacet/support" class="hover:text-orange-600 transition-colors">Support</a>
+				</p>
+			</div>
+		</article>
+	</Section>
+</Base>
