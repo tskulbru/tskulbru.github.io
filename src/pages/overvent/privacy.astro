@@ -12,7 +12,7 @@ const description = 'Privacy Policy for Overvent: Idle Reactor Shooter - relaxin
 			<h1>Privacy Policy for Overvent</h1>
 
 			<p class="text-sm text-gray-600 dark:text-gray-400">
-				Last updated: December 11, 2026
+				Last updated: December 16, 2026
 			</p>
 
 			<p>
@@ -22,102 +22,118 @@ const description = 'Privacy Policy for Overvent: Idle Reactor Shooter - relaxin
 			<h2>1. The short version</h2>
 
 			<ul>
-				<li>Overvent is a single-player idle game that works offline. You do not need an account, name or email to play, and the app has no login, chat, leaderboards or user-generated content.</li>
-				<li>Your reactor and progress are saved on your device only. We have no server profile for you.</li>
+				<li>You do not need an account, name or email to play. There is no Overvent server: we run no backend and keep no player database.</li>
+				<li>Your reactor and progress live on your device, and in your phone's own backup if you use one.</li>
 				<li>We use Google Firebase for analytics, crash reports and game settings, Google AdMob to show ads, RevenueCat to handle purchases, and Meta to measure our ads on Facebook and Instagram.</li>
-				<li>Advertising and tracking choices are yours. Where the law requires it, we ask for consent before ads or measurement use your data.</li>
+				<li>Advertising and tracking choices are yours. In the EEA, the UK and Switzerland we ask for consent before personalised ads, usage analytics or measuring our own ads. On iPhone the app also asks permission before it can use the advertising identifier. The game plays the same whatever you choose. Crash reports are sent whatever you answer (see 3.3).</li>
 				<li>The app is not directed at children under 13.</li>
-				<li>We do not sell your personal data.</li>
 			</ul>
 
 			<h2>2. Who is responsible</h2>
 
 			<p>
-				tskulbru.dev is the publisher of the app. Google, RevenueCat, Meta and the app stores process data under their own terms, as described below. The publisher is T Skulbru Development (Norwegian sole proprietorship, org. no. 838751342).
+				tskulbru.dev is the controller for the data described here that we receive. Google, RevenueCat, Meta, Apple and Google Play process data under their own terms, described below. The publisher is T Skulbru Development (Norwegian sole proprietorship, org. no. 838751342).
 			</p>
 
 			<h2>3. What we collect and why</h2>
 
 			<p>
-				We do not collect your name, email address, phone number, contacts, photos, precise location, microphone or camera data, or anything you type. The game has no text input. The data below is tied to random ids for your install or device, not to who you are.
+				We do not collect your name, email address, phone number, contacts, photos, precise location, microphone or camera data, or anything you type. The game has no text input. The data below is tied to random ids for your install or device. If you write to our support address, we receive your email address and what you write, and use it to answer you.
 			</p>
 
-			<h3>3.1 Firebase Analytics and Remote Config (Google)</h3>
+			<h3>3.1 Data on your device</h3>
 
 			<p>
-				Google Analytics for Firebase records how the app is used: events such as which screens you open, how far you get (for example finishing the tutorial, clearing a sector, beating a Guardian, doing a Meltdown), which upgrades you buy, and information about the device such as model, operating system version, app version, language and country or approximate location derived from the IP address. It uses a random app instance identifier. We use this to understand which parts of the game work and to improve it.
-            </p>
-
-			<p>
-				We use Firebase Remote Config to fetch game settings (for example ad timing) and to run tests. Google receives the same random install id, app version, language and country to answer. Where required, such as in the EEA and the UK, we ask for your consent for analytics and advertising storage, and the app respects your choice.
+				Your reactor, upgrades, sectors, Daily Directives, settings and a record of what you bought are stored on your device. We do not receive this save. Analytics events (3.2) do tell us about play, such as which sector was cleared. If your phone makes its own backups to your Apple or Google account, the game's data can be part of them.
 			</p>
 
-			<h3>3.2 Firebase Crashlytics (Google)</h3>
+			<h3>3.2 Firebase Analytics (Google)</h3>
 
 			<p>
-				If the app crashes, Crashlytics receives a crash report: what went wrong (the stack trace), device model, operating system version, memory and storage state, app version and a random install id. We use it to fix crashes.
-			</p>
-
-			<h3>3.3 Google AdMob and the Google consent tool</h3>
-
-			<p>
-				The game is free and shows ads from Google AdMob and its partners: an optional rewarded video you can watch for a bonus, and short ads after some Guardian fights. AdMob and its partners may use your device's advertising identifier, IP address, device information and your interactions with ads to show and measure ads, to prevent fraud, and, if you allow it, to personalise ads. Ad partners can receive this data. Google describes its practices at <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.
+				Firebase Analytics records how the app is used: events such as finishing the tutorial, clearing a sector, beating a Guardian, doing a Meltdown, buying an upgrade, changing a setting, opening the shop, purchases and ads; and device and app information such as model, operating system version, app version, language and approximate location derived from the IP address. It uses a random app instance identifier. We use this to understand which parts of the game work and to improve them.
 			</p>
 
 			<p>
-				In the EEA, the UK, Switzerland and other places where it is required, a consent message built with Google's User Messaging Platform asks about ads and data use. In the United States, the same tool provides the state privacy choices (opt-out of sale or sharing and targeted advertising). You can reopen your choices any time from Settings, "Privacy &amp; ads". If you decline personalised ads, you may still see ads, but they will be non-personalised.
+				In the EEA, the UK and Switzerland, Firebase Analytics is off until you agree, stays off if you say no, and is turned off if you withdraw your consent. Until the consent tool has answered, the app goes by your phone's region setting and time zone. In other countries analytics is on from the first start, and the app has no switch for it yet.
+			</p>
+
+			<h3>3.3 Firebase Crashlytics (Google)</h3>
+
+			<p>
+				If the app crashes or meets an error, Crashlytics receives a report: what went wrong (the stack trace), device model, operating system version, memory and storage state, app version and an install id. We use it to fix faults, not for advertising. To work out how many sessions are free of crashes, it also sends a short technical message when you use the app, even if nothing crashes: app and system version, device model, network type and an install id. Crash reporting is on in all countries from the moment the app starts, also before you have answered the consent message and after you have said no.
+			</p>
+
+			<h3>3.4 Firebase Remote Config (Google)</h3>
+
+			<p>
+				Remote Config sends the app a few settings (for example how often an ad may appear and how the game is balanced). It receives an install id, app version, language, platform and country to choose the settings. Like crash reporting, it runs in all countries whatever you answer in the consent message.
+			</p>
+
+			<h3>3.5 Google AdMob and the Google consent tool</h3>
+
+			<p>
+				The game is free and shows ads from Google AdMob and its partners: rewarded ads you can choose to watch for a bonus, and short ads after some Guardian fights. AdMob and its partners may use your device's advertising identifier, IP address, device information, crash and performance data and your interactions with ads and the app to show, measure and improve ads, to prevent fraud, and, if you allow it, to personalise ads. Ad partners can receive this data. Google describes this at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.
 			</p>
 
 			<p>
-				<strong>iOS:</strong> after the tutorial, right after the consent message where one applies, we ask for permission to track you across other companies' apps and websites (App Tracking Transparency). If you say no, the app works the same and the advertising identifier is not available to us or to ad partners. You can change the answer at any time in iPhone Settings, Privacy &amp; Security, Tracking, Overvent.
+				In the EEA, the UK and Switzerland, a consent message built with Google's User Messaging Platform asks about ads and measurement. It comes after the tutorial, before the first ad request. If you are offline then, the app asks later. You can change your answer in Settings, "Privacy &amp; ads", when you are connected to the internet. If you decline, you may still see ads, but they will be non-personalised. In other countries there is no such message, and ads can be personalised unless you limit it on your phone, as described here:
 			</p>
 
 			<p>
-				<strong>Android:</strong> you can reset or delete your advertising id in the system settings, Privacy, Ads.
+				<strong>iPhone:</strong> after the tutorial, and after the consent message where there is one, iOS asks whether the app may track you across other companies' apps and websites (App Tracking Transparency). It asks this also if you said no in the consent message. If you say no, the advertising identifier is not available to us or to ad partners and the game works the same. You can change the answer in iPhone Settings, Privacy &amp; Security, Tracking, Overvent.<br />
+				<strong>Android:</strong> you can reset or delete your advertising id in the system settings.
 			</p>
 
 			<p>
-				You can remove the short ads after Guardian fights by buying "No Interstitials". Rewarded ads are always optional.
+				Buying "No Interstitials" or the Station Pass removes the short ads after Guardian fights. Rewarded ads are always optional.
 			</p>
 
-			<h3>3.4 RevenueCat and the app stores</h3>
+			<h3>3.6 RevenueCat and the app stores</h3>
 
 			<p>
-				Purchases (Starter Pack, No Interstitials, Station Pass, Isotope packs) are processed by Apple or Google. We use RevenueCat to check purchases and unlock what you bought. RevenueCat receives a random anonymous app user id, what you bought, the price and currency, the time, the store transaction id, your country, device and operating system, and your IP address. We never receive your payment details or store account details.
-			</p>
-
-			<h3>3.5 Meta (Facebook) app events</h3>
-
-			<p>
-				We use the Meta (Facebook) SDK to measure whether our ads on Facebook and Instagram lead to installs and progress in the game. It only runs where your consent choices allow it. When it runs, Meta receives that the app was installed or opened, a small number of progress events (finishing the tutorial, reaching a new level), an anonymous Meta id, device and app information and your IP address. On iOS, Meta receives the advertising identifier only if you allow tracking (App Tracking Transparency).
+				Purchases (Starter Pack, No Interstitials and Station Pass) are processed by Apple or Google. We use RevenueCat to check purchases and unlock what you bought. RevenueCat receives a random anonymous app user id, receipts and purchase history, product ids, price and currency, store country, app version, device data and IP address. It gets the app user id and the device data also if you never buy anything. We never receive your payment details.
 			</p>
 
 			<p>
-				RevenueCat can also pass a purchase on to Meta through its Meta Conversions integration, using Meta's anonymous id and device identifiers, to measure which ad campaign led to it. This only happens after you have agreed to tracking and ads consent where asked. We do not use Facebook Login and do not receive your Facebook profile. Meta is an independent controller for its own advertising purposes; see <a href="https://www.facebook.com/privacy/policy">https://www.facebook.com/privacy/policy</a>.
+				On iPhone, the app can send RevenueCat an attribution token made by Apple. With it, RevenueCat can ask Apple whether one of our App Store ads led to the install, and which campaign, ad group and keyword it was. We use this to see which ads work. It does not use the advertising identifier. In the EEA, the UK and Switzerland this happens only if you agree in the consent message. Elsewhere it happens when the app starts. If you later withdraw your consent, no new token is collected from the next time the app starts.
 			</p>
 
-			<h3>3.6 Notifications</h3>
+			<p>
+				When Meta measurement is on (see 3.7), RevenueCat also receives the anonymous Meta id and device identifiers, including the advertising identifier if your device allows it. If you say no in the consent message, or withdraw your consent, the app removes these from RevenueCat.
+			</p>
+
+			<h3>3.7 Meta (Facebook) app events</h3>
 
 			<p>
-				This version of the app does not send push notifications. If we add them, we will update this policy.
+				We use the Meta (Facebook) SDK to measure whether our ads on Facebook and Instagram lead to installs and play. It does not start until the consent step in the app is done. In the EEA, the UK and Switzerland it only runs if you agree there, and you can change that in Settings, "Privacy &amp; ads". In other countries it runs without a consent message, and the app has no switch for it yet. There you can limit it by refusing tracking on iPhone, or by deleting your advertising id on Android.
+			</p>
+
+			<p>
+				When it runs, Meta receives app events (the app was opened, the tutorial was finished, a new sector was reached), an anonymous Meta id, device and app information and IP address. On iPhone, Meta receives the advertising identifier only if you allow tracking (App Tracking Transparency). On Android, Meta receives it unless you have deleted it. An event recorded just before you withdraw your consent can still be sent. We do not send your purchases to Meta. We do not use Facebook Login and do not receive your Facebook profile. Meta is an independent controller for its own advertising purposes; see <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">https://www.facebook.com/privacy/policy</a>.
+			</p>
+
+			<h3>3.8 Ratings and notifications</h3>
+
+			<p>
+				When the app asks for a rating it uses Apple's or Google's own review sheet; we do not receive your answer except as the store shows it. The app sends no notifications.
 			</p>
 
 			<h2>4. Why we use the data</h2>
 
 			<p>
-				To run and improve the game, fix crashes, understand how it is played, show ads and measure our advertising, and pay for the game through ads and optional purchases. The game is the same for everyone: ads and purchases never change the difficulty for you. Where the GDPR applies, our legal bases are our legitimate interest in running and improving the game, your consent for ads, tracking and measurement where we ask for it, and performance of a contract for purchases.
+				To run and improve the game, fix crashes, understand how it is played, show ads, measure our advertising and handle purchases. Where the GDPR applies, our legal bases are your consent for ads, analytics and measurement where we ask for it, performance of a contract for purchases, and our legitimate interest in a game that works for crash reports, game settings and answering support mail.
 			</p>
 
-			<h2>5. Who receives your data</h2>
+			<h2>5. Who receives data</h2>
 
 			<div class="overflow-x-auto"><table>
 			<thead><tr><th>Recipient</th><th>Role</th><th>Where</th></tr></thead>
 			<tbody>
 			<tr><td>Google (Firebase, AdMob, UMP)</td><td>Processor for Firebase; independent controller for some advertising purposes</td><td>Global, including the US</td></tr>
 			<tr><td>RevenueCat</td><td>Processor</td><td>US</td></tr>
-			<tr><td>Meta Platforms (Meta SDK, Conversions API)</td><td>Independent controller for ad measurement</td><td>Global, including the US</td></tr>
-			<tr><td>Apple, Google Play</td><td>Independent controllers for the store and payments</td><td>Global</td></tr>
-			<tr><td>Authorities</td><td>Only if the law requires it</td><td>—</td></tr>
+			<tr><td>Meta Platforms (Meta SDK)</td><td>Independent controller for ad measurement</td><td>Global, including the US</td></tr>
+			<tr><td>Apple and Google Play</td><td>Independent controllers for the store, payments and App Store ads</td><td>Global</td></tr>
+			<tr><td>Authorities</td><td>Only if the law requires it</td><td></td></tr>
 			</tbody></table></div>
 
 			<p>
@@ -127,35 +143,29 @@ const description = 'Privacy Policy for Overvent: Idle Reactor Shooter - relaxin
 			<h2>6. International transfers</h2>
 
 			<p>
-				Some providers are in the US or other countries outside the EEA. They rely on the EU-US Data Privacy Framework certification or on Standard Contractual Clauses, as described in their own terms.
+				Some providers are in the US or other countries outside the EEA. They rely on the EU-US Data Privacy Framework or on Standard Contractual Clauses, as described in their own terms.
 			</p>
 
-			<h2>7. How long we keep data</h2>
+			<h2>7. How long data is kept</h2>
 
 			<div class="overflow-x-auto"><table>
 			<thead><tr><th>Data</th><th>Retention</th></tr></thead>
 			<tbody>
-			<tr><td>Game progress</td><td>On your device only, until you delete the app or reset the game</td></tr>
-			<tr><td>Analytics and crash data</td><td>According to Firebase settings: 14 months for analytics user-level data, shorter for crash reports</td></tr>
-			<tr><td>Purchase records</td><td>As long as needed for your purchases to work and for legal accounting duties</td></tr>
+			<tr><td>Game progress</td><td>On your device until you delete the app; "Reset progress" in Settings starts the game over. A copy in your phone's own backup follows your backup settings</td></tr>
+			<tr><td>Analytics data at Google</td><td>2 months for single events; 14 months after your last use for data tied to the app instance identifier</td></tr>
+			<tr><td>Crash reports at Google</td><td>90 days, then Google starts deleting them</td></tr>
+			<tr><td>Purchase records (RevenueCat)</td><td>As long as needed for your purchases to work and for legal accounting duties</td></tr>
 			<tr><td>Ad and measurement data</td><td>Held by Google and Meta under their own policies</td></tr>
 			</tbody></table></div>
 
 			<h2>8. Your rights and choices</h2>
 
 			<p>
-				Under the GDPR (EEA and UK) and similar laws you can ask for access to your data, correction, deletion, restriction, a copy in a usable format (portability), and you can object to processing based on legitimate interest. You can withdraw consent at any time without affecting earlier processing. You can complain to your local data protection authority. Because the data is tied to random ids and not to your name, we may need an id from you (such as your RevenueCat app user id or a purchase transaction id) to find it.
+				Under the GDPR (EEA and UK) and similar laws you can ask for access to your data, correction, deletion, restriction and portability, and object to processing based on legitimate interest. You can withdraw consent at any time without affecting earlier processing. You can complain to your local data protection authority. Write to <a href="mailto:support-overvent@tskulbru.dev">support-overvent@tskulbru.dev</a> or see <a href="/overvent/delete-data">Delete your data</a>; we answer within one month. Because we hold only random identifiers, we may ask for details that help us find your data, such as a purchase receipt or the date you installed the app. Deleting the app ends new data collection from your device.
 			</p>
 
-			<ul>
-				<li><strong>Ad consent:</strong> Settings, "Privacy &amp; ads".</li>
-				<li><strong>iPhone tracking:</strong> iPhone Settings, Privacy &amp; Security, Tracking, Overvent.</li>
-				<li><strong>Android advertising id:</strong> Settings, Privacy, Ads, to reset or delete it.</li>
-				<li><strong>Deleting data:</strong> uninstalling the app removes your save from the device. To have the data for your install removed, see <a href="/overvent/delete-data">Delete your data</a> or write to <a href="mailto:support-overvent@tskulbru.dev">support-overvent@tskulbru.dev</a>. We answer within one month.</li>
-			</ul>
-
 			<p>
-				US state residents (California and others) may also have the right to know, delete, correct and opt out of sale or sharing of personal data. We do not sell data. Interest-based advertising can count as "sharing" under some state laws; use "Privacy &amp; ads" in Settings to opt out.
+				US state residents (California and others) may also have the right to know, delete, correct and opt out of sale or sharing of personal data. We do not sell data. Interest-based advertising can count as "sharing" under some state laws. To limit it, refuse tracking on iPhone or delete your advertising id on Android (see 3.5 and 3.7).
 			</p>
 
 			<h2>9. Children</h2>
