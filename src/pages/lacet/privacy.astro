@@ -12,7 +12,7 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			<h1>Privacy Policy for Lacet</h1>
 
 			<p class="text-sm text-gray-600 dark:text-gray-400">
-				Last updated: December 11, 2026
+				Last updated: December 16, 2026 (Apple Ads measurement, Meta and crash reports explained; consent text updated)
 			</p>
 
 			<p>
@@ -23,9 +23,9 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 
 			<ul>
 				<li>You do not need an account, name or email to play. There is no Lacet server: we run no backend and keep no player database.</li>
-				<li>Your progress, settings and Greenhouse collection live on your device. If you are signed in to Game Center (iPhone and iPad) or Google Play Games (Android), the app also keeps one backup copy of your progress in your own Apple or Google account, so you can restore it on a new device.</li>
+				<li>Your progress, settings and Greenhouse collection live on your device, and in your phone's own backup if you use one. If you are signed in to Game Center (iPhone and iPad) or Google Play Games (Android), the app also keeps one backup copy of your progress in your own Apple or Google account, so you can restore it on a new device.</li>
 				<li>We use Google Firebase for analytics and crash reports, Google AdMob to show ads, RevenueCat to handle purchases, and Meta to measure our ads on Facebook and Instagram.</li>
-				<li>Ads and tracking are your choice. Where the law asks for it we ask for your consent first, and on iPhone the app asks permission before it can use the advertising identifier. The game plays the same whatever you choose.</li>
+				<li>Advertising and tracking choices are yours. From version 1.0.3, in the EEA, the UK and Switzerland we ask for consent before personalised ads, usage analytics or measuring our own ads. On iPhone and iPad the app also asks permission before it can use the advertising identifier. The game plays the same whatever you choose. Crash reports are sent whatever you answer (see 3.4).</li>
 				<li>One purchase (Lacet Premium) removes every ad.</li>
 				<li>The app is not directed at children under 13.</li>
 			</ul>
@@ -38,10 +38,10 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 
 			<h2>3. What we collect and why</h2>
 
-			<h3>3.1 Data that stays on your device</h3>
+			<h3>3.1 Data on your device</h3>
 
 			<p>
-				Solved levels, stars, Daily results and streaks, hints, settings, your Greenhouse and Studio selections, and the reminder schedule. We never receive this unless you use cloud save (3.2).
+				Solved levels, stars, Daily results and streaks, hints, settings, your Greenhouse and Studio selections, and the reminder schedule are stored on your device. We do not receive this save, also not when you use cloud save (3.2). Analytics events (3.3) do tell us about play, such as which level was finished. If your phone makes its own backups to your Apple or Google account, the game's data can be part of them.
 			</p>
 
 			<h3>3.2 Cloud save (Game Center, iCloud, Google Play Games)</h3>
@@ -53,38 +53,46 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			<h3>3.3 Firebase Analytics (Google)</h3>
 
 			<p>
-				Firebase Analytics records how the app is used: events such as starting or finishing a level, a Daily, using a hint, opening an offer, purchases and ad events; and device and app information such as model, operating system version, app version, language and approximate location derived from the IP address. It uses an app instance identifier. We use this to understand which parts of the game work and to improve them. In the EEA, the UK and Switzerland analytics follow your choice in the consent message.
+				Firebase Analytics records how the app is used: events such as starting or finishing a level, a Daily, using a hint, opening an offer, purchases and ad events; and device and app information such as model, operating system version, app version, language and approximate location derived from the IP address. It uses an app instance identifier. We use this to understand which parts of the game work and to improve them.
+			</p>
+
+			<p>
+				From version 1.0.3, in the EEA, the UK and Switzerland, Firebase Analytics is off until you agree, stays off if you say no, and is turned off if you withdraw your consent. Until the consent tool has answered, the app goes by your phone's region setting and time zone. The first time you open the app after updating to version 1.0.3, one last batch of analytics data can still be sent. In other countries analytics is on from the first start, and the app has no switch for it yet.
 			</p>
 
 			<h3>3.4 Firebase Crashlytics (Google)</h3>
 
 			<p>
-				If the app crashes, Crashlytics receives a crash report: stack trace, device model, operating system version, memory and storage state, app version and an install id. We use it to fix crashes.
+				If the app crashes, Crashlytics receives a crash report: the stack trace, device model, operating system version, memory and storage state, app version, and an install id. We use it to fix crashes, not for advertising. To work out how many sessions are free of crashes, it also sends a short technical message when you use the app, even if nothing crashes: app and system version, device model, network type and an install id. Crash reporting is on in all countries from the moment the app starts, also before you have answered the consent message and after you have said no.
 			</p>
 
 			<h3>3.5 Firebase Remote Config (Google)</h3>
 
 			<p>
-				Remote Config sends the app a few settings (for example how often an ad may appear and how many hints an ad gives). It receives the app instance id, app version, language, platform and country to choose the settings.
+				Remote Config sends the app a few settings (for example how often an ad may appear and how many hints an ad gives). It receives an install id, app version, language, platform and country to choose the settings. Like crash reporting, it runs in all countries whatever you answer in the consent message.
 			</p>
 
 			<h3>3.6 Google AdMob and the Google consent tool</h3>
 
 			<p>
-				The free version shows ads from Google AdMob and its partners. AdMob and its partners may use your device's advertising identifier, IP address, device information and your interactions with ads to show and measure ads, prevent fraud and, if you allow it, personalise ads. Google describes this at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.
+				The free version shows ads from Google AdMob and its partners. AdMob and its partners may use your device's advertising identifier, IP address, device information, crash and performance data and your interactions with ads and the app to show, measure and improve ads, to prevent fraud, and, if you allow it, to personalise ads. Ad partners can receive this data. Google describes this at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.
 			</p>
 
 			<p>
-				Where required (EEA, UK, Switzerland) a consent message built with Google's User Messaging Platform appears early in play, before the first ad request. You can reopen it any time in Settings, "Privacy choices". If you decline you may still see ads, but they are not personalised.
+				Where it is required, a consent message built with Google's User Messaging Platform asks about ads and measurement, before the first ad request. On iPhone and iPad it comes when you start your first level after the tutorial. On Android it comes after you have solved a couple of levels. With Lacet Premium it is not shown by itself. Where the message applies, you can change your answer in Settings, "Privacy choices", when you are connected to the internet. From version 1.0.3 you can also find it there before the message has been shown, and with Lacet Premium. If you decline, you may still see ads, but they will be non-personalised.
 			</p>
 
 			<p>
-				<strong>iPhone and iPad:</strong> after you have played for a while, Lacet explains why it asks, then shows Apple's App Tracking Transparency prompt. If you say no, the advertising identifier is not available to us or to ad partners and the game works the same.<br />
+				Ads are non-personalised unless you turn on "Personalised ads" in Settings or allow tracking on iPhone. You can turn "Personalised ads" off again in the same place.
+			</p>
+
+			<p>
+				<strong>iPhone and iPad:</strong> right after the consent step, Lacet explains why it asks, then shows Apple's App Tracking Transparency prompt. If you say no, the advertising identifier is not available to us or to ad partners and the game works the same.<br />
 				<strong>Android:</strong> you can reset or delete your advertising id in the system settings.
 			</p>
 
 			<p>
-				Ad content is limited to a family-friendly rating. Lacet Premium removes all ads, including the optional rewarded ads.
+				We ask Google to limit ads to its "PG" content rating. Lacet Premium removes all ads, including the optional rewarded ads.
 			</p>
 
 			<h3>3.7 RevenueCat and the app stores</h3>
@@ -93,10 +101,22 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 				Purchases are processed by Apple or Google. We use RevenueCat to check purchases and unlock what you bought (Lacet Premium and the Ink pack). RevenueCat receives a random anonymous app user id, receipts and purchase history, product ids, price and currency, store country, app version and device data and IP address. We never receive your payment details.
 			</p>
 
+			<p>
+				From version 1.0.3, on iPhone and iPad, the app can send RevenueCat an attribution token made by Apple. RevenueCat sends it to Apple to learn whether one of our App Store ads led to the install, and which campaign, ad group and keyword it was. We use this to see which ads work. It does not use the advertising identifier. In the EEA, the UK and Switzerland this happens only if you agree in the consent message. Elsewhere it happens when the app starts. If you later withdraw your consent, no new token is collected from the next time the app starts.
+			</p>
+
+			<p>
+				When Meta measurement is on (see 3.8), RevenueCat also receives the anonymous Meta id and device identifiers, including the advertising identifier if your device allows it. From version 1.0.3, if you say no in the consent message, the app removes these from RevenueCat.
+			</p>
+
 			<h3>3.8 Meta (Facebook) app events</h3>
 
 			<p>
-				We use the Meta (Facebook) SDK to measure whether our ads on Facebook and Instagram lead to installs and purchases. It does not start until the consent message has been handled; where the consent message is shown (for example in the EU, EEA and UK), it only runs if you agree there. When it runs, Meta receives app events (the app was opened, the tutorial was finished, a number of levels was solved), an anonymous Meta id, device and app information and IP address. On iOS, Meta receives the advertising identifier only if you allow tracking (App Tracking Transparency). Purchase events (product, price and currency) are sent to Meta through RevenueCat. We do not use Facebook Login and do not receive your Facebook profile. Meta is an independent controller for its own advertising purposes; see <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">https://www.facebook.com/privacy/policy</a>.
+				We use the Meta (Facebook) SDK to measure whether our ads on Facebook and Instagram lead to installs and play. It does not start until the consent step in the app is done. From version 1.0.3, where the consent message is required (the EEA, the UK and Switzerland), it only runs if you agree there, and you can change that in Settings, "Privacy choices". In other countries it runs without a consent message, and the app has no switch for it yet. There you can limit it by refusing tracking on iPhone, or by deleting your advertising ID on Android.
+			</p>
+
+			<p>
+				When it runs, Meta receives app events (the app was opened, the tutorial was finished, a number of levels was solved), an anonymous Meta id, device and app information and IP address. On iOS, Meta receives the advertising identifier only if you allow tracking (App Tracking Transparency). On Android, Meta receives it unless you have deleted it. An event recorded just before you withdraw your consent can still be sent. We do not send your purchases to Meta. We do not use Facebook Login and do not receive your Facebook profile. Meta is an independent controller for its own advertising purposes; see <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">https://www.facebook.com/privacy/policy</a>.
 			</p>
 
 			<h3>3.9 Reminders</h3>
@@ -112,10 +132,6 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			</p>
 
 			<p>
-				We do not use Facebook, Meta or any other advertising or attribution SDK.
-			</p>
-
-			<p>
 				We do not collect your name, email address, phone number, contacts, photos, precise location, microphone or camera data.
 			</p>
 
@@ -126,8 +142,8 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			<tbody>
 			<tr><td>Google (Firebase, AdMob, UMP)</td><td>Processor for Firebase; independent controller for some advertising purposes</td><td>Global, including the US</td></tr>
 			<tr><td>RevenueCat</td><td>Processor</td><td>US</td></tr>
-			<tr><td>Meta Platforms (Meta SDK, Conversions API)</td><td>Independent controller for ad measurement</td><td>Global, including the US</td></tr>
-			<tr><td>Apple (Game Center, iCloud, App Store) and Google (Play Games, Google Play)</td><td>Independent controllers for the store, payments and the saved game</td><td>Global</td></tr>
+			<tr><td>Meta Platforms (Meta SDK)</td><td>Independent controller for ad measurement</td><td>Global, including the US</td></tr>
+			<tr><td>Apple (Game Center, iCloud, App Store) and Google (Play Games, Google Play)</td><td>Independent controllers for the store, payments, the saved game and App Store ads</td><td>Global</td></tr>
 			<tr><td>Authorities</td><td>Only if the law requires it</td><td></td></tr>
 			</tbody></table></div>
 
@@ -144,8 +160,8 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			<div class="overflow-x-auto"><table>
 			<thead><tr><th>Data</th><th>Retention</th></tr></thead>
 			<tbody>
-			<tr><td>Analytics (Firebase)</td><td>Up to 14 months for user-level data, then only aggregates</td></tr>
-			<tr><td>Crash reports</td><td>Per Firebase: about 90 days</td></tr>
+			<tr><td>Analytics data at Google</td><td>2 months for single events; 14 months after your last use for data tied to the app instance identifier</td></tr>
+			<tr><td>Crash reports at Google</td><td>90 days, then Google starts deleting them</td></tr>
 			<tr><td>Purchase records (RevenueCat)</td><td>As long as needed for your purchases to work and for legal accounting duties</td></tr>
 			<tr><td>Saved game in iCloud or Play Games</td><td>Until you delete it</td></tr>
 			</tbody></table></div>
@@ -153,7 +169,11 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			<h2>7. Your rights</h2>
 
 			<p>
-				Under the GDPR (EEA and UK) and similar laws you can ask for access to your data, correction, deletion, restriction and portability, and object to processing based on legitimate interest. You can withdraw consent at any time. You can complain to your local data protection authority. Write to <a href="mailto:support-lacet@tskulbru.dev">support-lacet@tskulbru.dev</a>; we answer within one month. Because we hold only random identifiers, we may ask for details that help us find your data, such as a purchase receipt or the date you installed the app. Deleting the app and resetting your advertising id in system settings ends new data collection. US state residents may also have rights to know, delete, correct and opt out of sale or sharing; we do not sell data, and "Privacy choices" in Settings opts you out of personalised ads.
+				Under the GDPR (EEA and UK) and similar laws you can ask for access to your data, correction, deletion, restriction and portability, and object to processing based on legitimate interest. You can withdraw consent at any time without affecting earlier processing. You can complain to your local data protection authority. Write to <a href="mailto:support-lacet@tskulbru.dev">support-lacet@tskulbru.dev</a>; we answer within one month. Because we hold only random identifiers, we may ask for details that help us find your data, such as a purchase receipt or the date you installed the app. Deleting the app ends new data collection from your device.
+			</p>
+
+			<p>
+				US state residents (California and others) may also have the right to know, delete, correct and opt out of sale or sharing of personal data. We do not sell data. Interest-based advertising can count as "sharing" under some state laws. To stop personalised ads, turn off "Personalised ads" in Settings. To limit Meta measurement, see 3.8.
 			</p>
 
 			<h2>8. Children</h2>
@@ -171,7 +191,7 @@ const description = 'Privacy Policy for Lacet - relaxing logic puzzle game';
 			<h2>10. Changes</h2>
 
 			<p>
-				We will post changes on this page and change the date. For material changes we will tell you in the app.
+				We will post changes on this page and change the date.
 			</p>
 
 			<h2>11. Contact</h2>
