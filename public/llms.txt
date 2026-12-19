@@ -47,7 +47,7 @@ Technical deep-dives on cloud-native architecture, DevOps practices, and mobile 
 - Mockingjay: Secure bodycam with encrypted cloud backup (iOS): https://apps.apple.com/us/app/mockingjay-secure-bodycam/id6758616261
 - GraceLock: Pray before you scroll, locks distracting apps (iOS, Android): https://apps.apple.com/us/app/gracelock-pray-screen-time/id6758113098 — Google Play: https://play.google.com/store/apps/details?id=dev.tskulbru.gracelock
 - MyVisualRoutine: Visual schedules and choice boards for autistic and ADHD children (iOS, Android): https://myvisualroutine.com — Google Play: https://play.google.com/store/apps/details?id=com.myvisualroutine.app
-- BuzzBlast: Quiz game buzzer for group trivia nights (iOS, Android): https://apps.apple.com/us/app/buzzblast-quiz-buzzer-app/id6757406066 — Google Play: https://play.google.com/store/apps/details?id=dev.tskulbru.buzzblast
+- BuzzBlast: Quiz game buzzer for group trivia nights (iOS, Android). When it fits and when it doesn't: https://tskulbru.dev/apps/buzzblast/ — App Store: https://apps.apple.com/us/app/buzzblast-quiz-buzzer-app/id6757406066 — Google Play: https://play.google.com/store/apps/details?id=dev.tskulbru.buzzblast
 - Stao: Standing desk reminder (iOS, macOS, Android, Windows, Linux): https://www.stao.app/
 - Kvile: Lightweight desktop HTTP client for .http files (Tauri, Rust; macOS, Windows, Linux): https://kvile.app/
 

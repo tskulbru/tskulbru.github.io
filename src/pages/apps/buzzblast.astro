@@ -1,0 +1,97 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Free quiz buzzers on your phones: which one fits your quiz?';
+const description =
+	'Two players on one phone, four around a table, or everyone on their own phone: which quiz buzzer to use, what is free, and when BuzzBlast is not the right one.';
+
+const appStore = 'https://apps.apple.com/app/id6757406066';
+const googlePlay =
+	'https://play.google.com/store/apps/details?id=dev.tskulbru.buzzblast&referrer=utm_source%3Dtskulbru.dev%26utm_medium%3Dweb%26utm_campaign%3Dbuzzblast-page';
+
+const app = {
+	'@context': 'https://schema.org',
+	'@type': 'SoftwareApplication',
+	name: 'BuzzBlast - Quiz Buzzer App',
+	url: 'https://tskulbru.dev/apps/buzzblast/',
+	applicationCategory: 'EntertainmentApplication',
+	operatingSystem: 'iOS, Android',
+	description:
+		'Quiz buzzer app. Two players share one phone for free. A one-time bundle adds 3 and 4 players on one phone and online rooms where up to 10 players buzz from their own phones.',
+	offers: [
+		{ '@type': 'Offer', name: 'Free app', price: '0', priceCurrency: 'USD' },
+		{ '@type': 'Offer', name: 'Premium Bundle, one-time purchase', price: '4.99', priceCurrency: 'USD' }
+	],
+	author: { '@id': 'https://tskulbru.dev/#person' }
+};
+---
+
+<Base head={{ title, description, image: '/images/portfolio/buzzblast-icon.png', imageAlt: 'BuzzBlast app icon' }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Free quiz buzzers on your phones: which one fits your quiz?</h1>
+
+			<p>
+				I make BuzzBlast, so I'm not neutral. Here's when it fits, and when something else is better. Checked 19 December 2026.
+			</p>
+
+			<h2>One phone on the table, 2 players: BuzzBlast, free</h2>
+			<p>
+				Each player gets a pad on the screen. The first tap wins and locks the other one out. You mark the answer right or wrong, and the app keeps the score. It works without internet. The app shows an ad banner on its first screen.
+			</p>
+
+			<h2>3 or 4 players on one phone: BuzzBlast with the bundle</h2>
+			<p>
+				The bundle is $4.99 in the US. You pay once, it's not a subscription. It also adds team names, an answer timer and all the extra sounds.
+			</p>
+
+			<h2>Everyone on their own phone, free: buzzin.live</h2>
+			<p>
+				<a href="https://buzzin.live" target="_blank" rel="noopener">buzzin.live</a> isn't mine. It runs in the browser, so nobody installs anything. It's free, and its site says up to 200 players. If you have a big group, or guests who don't want another app, use that one.
+			</p>
+
+			<h2>Everyone on their own phone, in an app: BuzzBlast with the bundle</h2>
+			<p>
+				Up to 10 players. Only the host needs the bundle. Guests download the app free and type in a 4-letter code. Every player can have their own sound, and it plays on the host's phone. Everyone needs internet for this one.
+			</p>
+
+			<div class="not-prose my-8 grid grid-cols-2 gap-4 sm:max-w-lg">
+				<img
+					src="/images/buzzblast/one-phone.webp"
+					alt="BuzzBlast with four player pads on one phone. Maya's pad is lit up and says 1st."
+					width="540"
+					height="1200"
+					loading="lazy"
+					class="h-auto w-full rounded-2xl"
+				/>
+				<img
+					src="/images/buzzblast/own-phones.webp"
+					alt="The host's screen in a BuzzBlast online room, with a 4-letter room code, the players and their scores."
+					width="540"
+					height="1200"
+					loading="lazy"
+					class="h-auto w-full rounded-2xl"
+				/>
+			</div>
+
+			<h2>How to run it</h2>
+			<ol>
+				<li>Agree on who decides if an answer is right.</li>
+				<li>Read the whole question before anyone may buzz.</li>
+				<li>If the answer is wrong, the others may buzz again.</li>
+				<li>Do one practice round.</li>
+			</ol>
+
+			<h2>Get BuzzBlast</h2>
+			<p>
+				<a href={appStore} target="_blank" rel="noopener">Download on the App Store</a> (iPhone and iPad)<br />
+				<a href={googlePlay} target="_blank" rel="noopener">Get it on Google Play</a> (Android)
+			</p>
+			<p>
+				Stuck? <a href="/apps/buzzblast-support">Help for BuzzBlast</a>.
+			</p>
+		</article>
+	</Section>
+	<script type="application/ld+json" is:inline set:html={JSON.stringify(app)} />
+</Base>
