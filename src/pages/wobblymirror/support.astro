@@ -1,0 +1,47 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Wobbly Mirror - Support';
+const description = 'Help and support for Wobbly Mirror, a silly offline mirror for little ones.';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<h1>Wobbly Mirror Support</h1>
+
+			<h2>Frequently Asked Questions</h2>
+
+			<h3>Does the app need an internet connection?</h3>
+			<p>No. Everything works offline, and the app has no account or sign-in.</p>
+
+			<h3>Where are the mirror clips and family photos kept?</h3>
+			<p>
+				Only on this device, in the app's private storage. Deleting the app deletes them. Grown-ups can delete single clips or photos in the Grown-ups area.
+			</p>
+
+			<h3>How do I share a saved clip?</h3>
+			<p>
+				Open the Grown-ups area (a short check keeps little fingers out), go to the saved mirror clips and use the share button. The phone's own share sheet opens and you choose where the clip goes. The app itself never sends anything.
+			</p>
+
+			<h3>Why does the app ask for the camera and microphone?</h3>
+			<p>
+				The camera is the mirror. The microphone is for the silly voices and for the sound in mirror clips. Both are used live on the device and never sent anywhere.
+			</p>
+
+			<h2>Contact</h2>
+			<p>
+				Found a bug or have an idea? Email <a href="mailto:support-lacet@tskulbru.dev">support-lacet@tskulbru.dev</a>. Include your device model and the app version.
+			</p>
+
+			<div class="mt-12 p-6 bg-gray-100 dark:bg-gray-800 rounded-lg">
+				<p class="text-sm text-center text-gray-600 dark:text-gray-400">
+					<a href="/wobblymirror/" class="hover:text-orange-600 transition-colors">&larr; Back to Wobbly Mirror</a> |
+					<a href="/wobblymirror/privacy" class="hover:text-orange-600 transition-colors">Privacy Policy</a>
+				</p>
+			</div>
+		</article>
+	</Section>
+</Base>
