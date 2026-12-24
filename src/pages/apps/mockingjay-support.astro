@@ -23,7 +23,7 @@ const description = 'Support and help for Mockingjay - Secure Video Recording Ap
 			<ol>
 				<li>Open Mockingjay and complete the welcome screen</li>
 				<li>Create a PIN (4-8 digits) - this protects your settings and recordings</li>
-				<li>Optionally set up a duress PIN for additional security</li>
+				<li>Optionally set up an Emergency PIN</li>
 				<li>Sign in with your Google account to enable cloud backup</li>
 				<li>You're ready to record</li>
 			</ol>
@@ -89,15 +89,15 @@ const description = 'Support and help for Mockingjay - Secure Video Recording Ap
 
 			<h2>Security Features</h2>
 
-			<h3>What is a duress PIN?</h3>
+			<h3>What is the Emergency PIN?</h3>
 			<p>
-				The duress PIN is a secondary PIN that appears to work normally but provides additional protection:
+				The Emergency PIN is a second PIN for when someone forces you to unlock the app:
 			</p>
 			<ul>
-				<li>When entered, it wipes local encryption keys</li>
-				<li>The app appears to function normally</li>
-				<li>Your cloud backup remains intact but inaccessible from the device</li>
-				<li>You can recover your recordings later on a new device</li>
+				<li>When entered, it locks this phone out of your recordings (it deletes the app's local key, the recordings list and saved shared links on this iPhone)</li>
+				<li>Recording stays locked until you restore with your recovery passphrase</li>
+				<li>The copy already uploaded to your Google Drive stays, and the list comes back from Drive after you restore</li>
+				<li>It never wipes the phone</li>
 			</ul>
 			<p>
 				This protects you if someone forces you to unlock the app.

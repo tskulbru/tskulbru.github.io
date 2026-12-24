@@ -88,19 +88,19 @@ Mockingjay's solution: **recording starts without any password.** Press the Acti
 
 The password is only required for sensitive actions: viewing recordings, changing settings, stopping a recording in progress. This inverts the usual security model—the PIN protects access to recordings and the ability to stop recording, not the ability to start.
 
-### The Duress PIN
+### The Emergency PIN
 
-<img src="/images/portfolio/mockingjay-duress.png" alt="Mockingjay duress PIN setup screen" style="float: right; max-width: 200px; margin: 0 0 1rem 1.5rem; border-radius: 12px;" />
+<img src="/images/portfolio/mockingjay-duress.png" alt="Mockingjay Emergency PIN setup screen" style="float: right; max-width: 200px; margin: 0 0 1rem 1.5rem; border-radius: 12px;" />
 
 Here's a darker scenario: someone forces you to reveal your PIN. Maybe they're holding you at gunpoint. Maybe they're threatening consequences if you don't comply.
 
-Mockingjay supports a "duress PIN"—a secondary code that appears to work normally but actually triggers a security wipe. When entered:
+Mockingjay has an Emergency PIN—a second code that locks this phone out of your recordings. When entered:
 
-1. All local encryption keys are deleted
-2. The app shows an empty recording history
-3. Any footage previously uploaded to the cloud remains there, still encrypted
+1. The app's local encryption key and recordings list are deleted
+2. Recording stays locked until you restore with your recovery passphrase
+3. Footage already uploaded stays in Google Drive, still encrypted
 
-The adversary sees what looks like a cooperative unlock. There's nothing suspicious—just an empty app with no recordings. Meanwhile, any footage that was successfully uploaded remains in Google Drive, encrypted with keys that no longer exist on the device.
+It never wipes the phone. Any footage that was successfully uploaded remains in Google Drive, encrypted with a key that is no longer on the device.
 
 Recovery happens later on a new device: sign into the same Google account, enter the original password to re-derive the decryption key, and access everything.
 
