@@ -94,7 +94,7 @@ The password is only required for sensitive actions: viewing recordings, changin
 
 Here's a darker scenario: someone forces you to reveal your PIN. Maybe they're holding you at gunpoint. Maybe they're threatening consequences if you don't comply.
 
-Mockingjay has an Emergency PIN—a second code that locks the app and deletes the app's own history on that iPhone. When entered:
+Mockingjay has an Emergency PIN—a second code that opens the app empty by deleting the app's own history on that iPhone. When entered:
 
 1. The app's local encryption key and recordings list are deleted
 2. Recording stays locked until you restore with your recovery passphrase
