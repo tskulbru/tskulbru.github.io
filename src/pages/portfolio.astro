@@ -9,7 +9,7 @@ const siteURL = 'https://tskulbru.dev';
 // JSON-LD only. Keep in sync with the App Store listings (name, genre, platforms, price).
 // Sunset or offline products (Arcana, StartRemoteWork, IssueFlow, The Journey) are left out on purpose.
 const portfolioItems = [
-	{ name: 'follow.fast', type: 'WebApplication', description: 'Social media posts made from your real app screens. AI drafts slideshows from your screenshots and push notifications every day, then publishes them to TikTok, Instagram, Facebook, Threads and Bluesky. In private beta.', category: 'BusinessApplication', os: 'Web', url: 'https://follow.fast' },
+	{ name: 'follow.fast', type: 'WebApplication', description: 'Social media posts made from your real app screens. AI drafts slideshows from your screenshots and push notifications every day, then publishes them to Instagram, Facebook, Threads and Bluesky and sends them to TikTok as drafts.', category: 'BusinessApplication', os: 'Web', url: 'https://follow.fast' },
 	{ name: 'Snip.fast', type: 'MobileApplication', description: 'Talk-to-edit video app for iPhone. Pick a video of yourself talking and it cuts the pauses and adds captions; type "make it 30 seconds" to shorten it. Speech recognition runs on the phone. First video free, then a subscription.', category: 'MultimediaApplication', os: 'iOS', url: 'https://snip.fast', installUrl: 'https://apps.apple.com/us/app/snip-fast-ai-auto-captions/id6852029344' },
 	{ name: 'Lacet', type: 'MobileApplication', description: 'Relaxing rotate-and-connect logic puzzle. Turn tiles until every line connects and the board blooms. One solution per board, a new Daily every day, no timers.', category: 'GameApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/lacet-relaxing-logic-puzzle/id6845930995', price: '0' },
 	{ name: 'Alibi Manor', type: 'MobileApplication', description: 'Cozy murder sudoku. Place every suspect on the floor plan of a 1930s country house so every alibi holds, then name the murderer. One solution per mystery, three new daily mysteries.', category: 'GameApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/alibi-manor-murder-sudoku/id6842963010', price: '0' },
@@ -80,7 +80,7 @@ const portfolioSchema = {
 		<article class="mb-16">
 			<div class="border-b border-gray-200 dark:border-gray-700 pb-2 mb-6">
 				<h2 class="text-2xl font-bold">follow.fast</h2>
-				<p class="text-orange-600 font-medium">Your app screens, turned into posts that post themselves</p>
+				<p class="text-orange-600 font-medium">Posts about your app, every day</p>
 			</div>
 
 			<!-- Logo and Feature Highlights -->
@@ -106,7 +106,7 @@ const portfolioSchema = {
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
 								<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
 							</svg>
-							<span>Publishes to 5 platforms</span>
+							<span>One post, five platforms</span>
 						</div>
 						<div class="flex items-center gap-2">
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -129,16 +129,16 @@ const portfolioSchema = {
 				<p>
 					<span class="font-bold text-orange-600">follow.fast</span> runs social media for apps. Paste an
 					App Store link and it pulls in the name, icon, description and screenshots. Every day it drafts
-					slideshow posts from the app's real screens and the push notifications the app really sends,
-					rendered on a phone in the scene, and publishes them to TikTok, Instagram, Facebook, Threads and
-					Bluesky. Approve the queue with one click, or switch on autopilot.
+					slideshow posts from the app's real screens and the push notifications you add from the app,
+					rendered on a phone in the scene. It publishes them to Instagram, Facebook, Threads and Bluesky,
+					and sends them to TikTok as drafts you publish in the TikTok app. Approve the queue with one click, or switch on autopilot.
 				</p>
 				<p>
-					I built it because I ship apps and never had time to post about them. It has posted daily for
+					I built it because I ship apps and never had time to post about them. It has posted for
 					four of my own apps since October 2026, across twelve slideshow formats: persona stories,
 					notification stories, listicles, myth vs fact and more. Formats that beat the median get picked
 					more often and the rest get retired. Any slide can be edited before it goes out, and the 4:5 feed
-					and 9:16 TikTok versions update together. Currently in private beta.
+					and 9:16 TikTok versions update together. Open for sign-up, with free posts to start.
 				</p>
 				<img
 					src="/images/portfolio/followfast-hero.png"
@@ -724,6 +724,7 @@ const portfolioSchema = {
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Dart</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Flame</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">AdMob</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">RevenueCat</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Firebase</span>
 				</div>
 			</div>
@@ -1783,8 +1784,8 @@ const portfolioSchema = {
 					columns as possible before running out of valid placements.
 				</p>
 				<p>
-					Compete on global leaderboards, earn medals from Bronze to Diamond based on your daily
-					performance, and challenge friends with custom puzzle boards via shareable challenge codes.
+					Compete on global leaderboards, take Gold, Silver or Bronze for a top-three finish
+					in the day's puzzle, and challenge friends with custom puzzle boards via shareable challenge codes.
 					Strategic power-ups like Skip, Swap, and One Cell add depth to gameplay. Works fully offline
 					with automatic score sync when reconnected.
 				</p>
@@ -1816,7 +1817,7 @@ const portfolioSchema = {
 			<!-- Links -->
 			<div class="flex flex-wrap gap-4">
 				<a
-					href="https://apps.apple.com/app/id6759858457"
+					href="https://apps.apple.com/us/app/linetris-daily-block-puzzle/id6759858457"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
@@ -1876,7 +1877,7 @@ const portfolioSchema = {
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
 								<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
 							</svg>
-							<span>Smart matching</span>
+							<span>Shared matches</span>
 						</div>
 						<div class="flex items-center gap-2">
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -1903,7 +1904,7 @@ const portfolioSchema = {
 				<p>
 					Create surveys and invite your partner, family, or friends to participate. The app shows
 					which names everyone agreed on, making it easy to find the perfect name together. Features
-					include super-likes for favorites, smart matching algorithms, and a demo mode to try
+					include super-likes for favorites, name meanings and origins, and a demo mode to try
 					before signing up.
 				</p>
 			</div>
@@ -1931,7 +1932,7 @@ const portfolioSchema = {
 			<!-- Links -->
 			<div class="flex flex-wrap gap-4">
 				<a
-					href="https://apps.apple.com/us/app/neimr-find-names-together/id6758278121"
+					href="https://apps.apple.com/us/app/neimr-baby-name-matcher/id6758278121"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
@@ -1958,7 +1959,7 @@ const portfolioSchema = {
 		<!-- Biblewise -->
 		<article class="mb-16">
 			<div class="border-b border-gray-200 dark:border-gray-700 pb-2 mb-6">
-				<h2 class="text-2xl font-bold">Biblewise</h2>
+				<h2 class="text-2xl font-bold">BibleWise</h2>
 				<p class="text-orange-600 font-medium">Test your Biblical knowledge through fun trivia</p>
 			</div>
 
@@ -1969,7 +1970,7 @@ const portfolioSchema = {
 					<div class="flex-shrink-0">
 						<img
 							src="/images/portfolio/biblewise-icon.png"
-							alt="Biblewise app icon"
+							alt="BibleWise app icon"
 							class="w-24 h-24 rounded-2xl shadow-lg"
 						/>
 					</div>
@@ -1991,7 +1992,7 @@ const portfolioSchema = {
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
 								<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
 							</svg>
-							<span>20 adventure levels</span>
+							<span>60 adventure levels</span>
 						</div>
 						<div class="flex items-center gap-2">
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -2007,17 +2008,17 @@ const portfolioSchema = {
 			<div class="text-sm space-y-4 mb-6">
 				<img
 					src="/images/portfolio/biblewise-hero.png"
-					alt="Biblewise app showing quiz interface"
+					alt="BibleWise app showing quiz interface"
 					class="float-right ml-4 mb-4 w-48 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700"
 				/>
 				<p>
-					<span class="font-bold text-orange-600">Biblewise</span> is an engaging Bible trivia app
+					<span class="font-bold text-orange-600">BibleWise</span> is an engaging Bible trivia app
 					that helps users deepen their Biblical knowledge through gamified learning. Answer questions
 					across categories like Old Testament, New Testament, Characters, Miracles, and Parables
 					while earning stars and maintaining streaks.
 				</p>
 				<p>
-					Features three game modes: Adventure Mode with 20 progressive levels, Daily Challenge
+					Features three game modes: Adventure Mode with 60 levels (10 free), Daily Challenge
 					for consistent practice, and Timed Mode for speed-based gameplay. Includes a hint system,
 					detailed explanations with Bible references, and progress tracking.
 				</p>
@@ -2032,7 +2033,6 @@ const portfolioSchema = {
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Jetpack Compose</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">SwiftData</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">RevenueCat</span>
-					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">AdMob</span>
 					<span class="px-3 py-1 text-xs rounded-full bg-gray-200 dark:bg-gray-700">Firebase</span>
 				</div>
 			</div>
@@ -2165,7 +2165,7 @@ const portfolioSchema = {
 			<!-- Links -->
 			<div class="flex flex-wrap gap-4">
 				<a
-					href="https://apps.apple.com/us/app/mockingjay-secure-recorder/id6758616261"
+					href="https://apps.apple.com/us/app/mockingjay-secure-bodycam/id6758616261"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
@@ -2211,7 +2211,7 @@ const portfolioSchema = {
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
 								<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
 							</svg>
-							<span>100+ curated prayers</span>
+							<span>100 prayers across 10 moods</span>
 						</div>
 						<div class="flex items-center gap-2">
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -2281,7 +2281,7 @@ const portfolioSchema = {
 			<!-- Links -->
 			<div class="flex flex-wrap gap-4">
 				<a
-					href="https://apps.apple.com/us/app/gracelock/id6758113098"
+					href="https://apps.apple.com/us/app/gracelock-pray-screen-time/id6758113098"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
@@ -2371,7 +2371,7 @@ const portfolioSchema = {
 					and First/Then boards.
 				</p>
 				<p>
-					Built on research-backed methodologies from ABA therapy and special education, the app
+					Built around the visual supports used in special education and therapy, the app
 					works out-of-the-box with 50+ preloaded activities. Premium features include custom photos
 					and voice recordings so children hear familiar voices. All data stays on-device with no
 					account required, ensuring complete privacy for sensitive family information.
@@ -2413,7 +2413,7 @@ const portfolioSchema = {
 					Website
 				</a>
 				<a
-					href="https://apps.apple.com/us/app/myvisualroutine/id6757563805"
+					href="https://apps.apple.com/us/app/myvisualroutine-autism-adhd/id6757563805"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
@@ -2467,7 +2467,7 @@ const portfolioSchema = {
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
 								<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
 							</svg>
-							<span>100+ sound effects</span>
+							<span>130+ sound effects</span>
 						</div>
 						<div class="flex items-center gap-2">
 							<svg class="w-5 h-5 text-orange-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -2525,7 +2525,7 @@ const portfolioSchema = {
 			<!-- Links -->
 			<div class="flex flex-wrap gap-4">
 				<a
-					href="https://apps.apple.com/us/app/buzzblast/id6757406066"
+					href="https://apps.apple.com/us/app/buzzblast-quiz-buzzer-app/id6757406066"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
@@ -2626,7 +2626,7 @@ const portfolioSchema = {
 					Website
 				</a>
 				<a
-					href="https://apps.apple.com/app/stao-standing-desk-reminder/id6756825085"
+					href="https://apps.apple.com/us/app/stao-standing-desk-reminder/id6756825085"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
