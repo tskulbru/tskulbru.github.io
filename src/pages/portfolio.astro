@@ -15,7 +15,7 @@ const portfolioItems = [
 	{ name: 'Alibi Manor', type: 'MobileApplication', description: 'Cozy murder sudoku. Place every suspect on the floor plan of a 1930s country house so every alibi holds, then name the murderer. One solution per mystery, three new daily mysteries.', category: 'GameApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/alibi-manor-murder-sudoku/id6842963010', price: '0' },
 	{ name: 'Jarl: Viking Saga', type: 'MobileApplication', description: 'Single-player idle Viking strategy game. Build a Norse steading, send longships to raid and trade across the real Viking world, and pass the saga to an heir. No PvP, nothing you buy changes the odds.', category: 'GameApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/jarl-viking-saga/id6841994102', price: '0' },
 	{ name: 'Overvent', type: 'MobileApplication', description: 'Relaxing idle reactor shooter. Guns fire by themselves at drifting sparks, you tap and swipe to pop the rest, and the heat ring builds to a big release. Nothing attacks you.', category: 'GameApplication', os: ['iOS', 'Android'], url: 'https://apps.apple.com/us/app/overvent-idle-reactor-shooter/id6846104082', price: '0' },
-	{ name: 'Wobbly Mirror', type: 'MobileApplication', description: 'Silly offline mirror for toddlers and preschoolers. Funny filters, a silly voice, shapes, drawing, sounds and family photos, set up once by a grown-up. No accounts, no ads, no analytics. Coming soon to the App Store.', category: 'EducationalApplication', os: 'iOS', url: 'https://tskulbru.dev/wobblymirror/' },
+	{ name: 'Wobbly Mirror', type: 'MobileApplication', description: 'Silly offline mirror for toddlers and preschoolers. Funny filters, a silly voice, shapes, drawing, sounds and family photos, set up once by a grown-up. No accounts, no ads, no analytics.', category: 'EducationalApplication', os: 'iOS', url: 'https://tskulbru.dev/wobblymirror/', installUrl: 'https://apps.apple.com/app/id6850272300', price: '0' },
 	{ name: 'Hearthside', type: 'MobileApplication', description: 'A crackling fireplace for your TV. Seamless looping fire, Christmas and cabin scenes, ambient sounds and a sleep timer. Made for the TV remote, no ads.', category: 'EntertainmentApplication', os: 'Android TV', url: 'https://play.google.com/store/apps/details?id=dev.tskulbru.hearthside', price: '0' },
 	{ name: 'Poker King', type: 'MobileApplication', description: 'Video poker for Android TV. Jacks or Better, Bonus Poker and Deuces Wild with the published pay tables and a strategy coach that shows the best hold. Play coins only, no real-money gambling.', category: 'GameApplication', os: 'Android TV', url: 'https://play.google.com/store/apps/details?id=dev.tskulbru.pokerking', price: '0' },
 	{ name: 'Puddlekin', type: 'MobileApplication', description: 'Shared baby tracker for feeds, sleep and diapers. Log in a few taps, then invite a partner, grandparent or nanny so everyone sees the same day. Records care, never prescribes it.', category: 'HealthApplication', os: ['iOS', 'Android'], url: 'https://puddlekin.app', installUrl: 'https://apps.apple.com/us/app/puddlekin-baby-tracker/id6818778934', price: '0' },
@@ -813,7 +813,7 @@ const portfolioSchema = {
 			<!-- Description -->
 			<div class="text-sm space-y-4 mb-6">
 				<p><span class="font-bold text-orange-600">Wobbly Mirror</span> is a silly mirror for toddlers and preschoolers. A grown-up sets it up once, then the child picks a big picture tile: Mirror with funny filters and short clips, Silly voice, Shapes, Sounds, Draw (drag a colour onto the page) and Family photos. Every activity has a one-tap Home button.</p>
-				<p>No accounts, no ads and no analytics; clips and photos stay on the device, and only a grown-up can share a clip, behind a parental gate. Free to start, with a one-time unlock in the Grown-ups area. Coming soon to the App Store. Built with Flutter.</p>
+				<p>No accounts, no ads and no analytics; clips and photos stay on the device, and only a grown-up can share a clip, behind a parental gate. Free to start, with a one-time unlock in the Grown-ups area. Built with Flutter.</p>
 			</div>
 
 			<!-- Tech Stack -->
@@ -831,12 +831,19 @@ const portfolioSchema = {
 			<div class="mb-6">
 				<h3 class="text-sm font-bold mb-2 text-gray-600 dark:text-gray-400">Platforms</h3>
 				<div class="flex flex-wrap gap-2">
-					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS (coming soon)</span>
+					<span class="px-3 py-1 text-xs rounded-full bg-orange-100 dark:bg-orange-900 text-orange-700 dark:text-orange-300">iOS</span>
 				</div>
 			</div>
 
 			<!-- Links -->
 			<div class="flex flex-wrap gap-4">
+				<a
+					href="https://apps.apple.com/app/id6850272300" target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
+				>
+					App Store
+				</a>
 				<a
 					href="/wobblymirror/"
 					class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-orange-600 dark:hover:bg-orange-600 dark:hover:text-white transition-colors"
