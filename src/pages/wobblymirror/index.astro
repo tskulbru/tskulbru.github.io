@@ -1,0 +1,61 @@
+---
+import Base from '@/layouts/Base.astro';
+import Section from '@/components/Section.astro';
+
+const title = 'Wobbly Mirror: A Silly Mirror for Little Ones';
+const description = 'Wobbly Mirror is a silly offline mirror for toddlers and preschoolers: funny filters, a silly voice, shapes, drawing, sounds and family photos. Coming soon to the App Store.';
+---
+
+<Base head={{ title, description }}>
+	<Section>
+		<article class="prose prose-gray dark:prose-invert max-w-4xl mx-auto">
+			<img
+				src="/images/portfolio/wobblymirror-icon.png"
+				alt="Wobbly Mirror app icon"
+				class="w-24 h-24 rounded-2xl shadow-lg not-prose"
+				width="96"
+				height="96"
+			/>
+
+			<h1>Wobbly Mirror</h1>
+
+			<p>
+				A silly mirror for toddlers and preschoolers. A grown-up sets it up once, then your child picks a big picture tile and plays. Every activity has a house button that takes your child back Home with one tap.
+			</p>
+
+			<h2>What is inside</h2>
+
+			<ul>
+				<li><strong>Mirror:</strong> see yourself with wobbly, funny filters, and record a short clip to watch back.</li>
+				<li><strong>Silly voice:</strong> talk to Wobbly and hear it said back in a funny voice.</li>
+				<li><strong>Shapes:</strong> drag the pieces into the matching holes. No score, no timer and no "game over".</li>
+				<li><strong>Sounds:</strong> tap a tile and it grows big with its sound and animation.</li>
+				<li><strong>Draw:</strong> drag a colour from the palette onto the page and draw with it.</li>
+				<li><strong>Family photos:</strong> look through photos of the family that a grown-up picked.</li>
+			</ul>
+
+			<p>
+				Part of the app is free. A one-time purchase in the Grown-ups area unlocks Family photos, Draw and sharing a saved clip. No subscription and no ads, and no purchase screen ever appears in front of your child.
+			</p>
+
+			<p>
+				Works offline, with no accounts and no analytics. Nothing leaves this device unless you share it yourself.
+			</p>
+
+			<p><strong>Coming soon to the App Store.</strong></p>
+
+			<h2>Support</h2>
+
+			<p>
+				Questions or bugs? Email <a href="mailto:support-lacet@tskulbru.dev">support-lacet@tskulbru.dev</a>. Please include your device and the app version.
+			</p>
+
+			<h2>Links</h2>
+
+			<ul>
+				<li><a href="/wobblymirror/support">Support and FAQ</a></li>
+				<li><a href="/wobblymirror/privacy">Privacy Policy</a></li>
+			</ul>
+		</article>
+	</Section>
+</Base>
